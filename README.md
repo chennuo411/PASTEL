@@ -1,4 +1,4 @@
-# PASTEL v1.00 package
+# PASTEL v1.00
 
 PASTEL is a pixel-resolved SED-fitting workflow.
 
@@ -105,6 +105,8 @@ nebular/
 psf_library/
 ```
 
+## The cutout stamp
+The default size of cutout stamp is 3"x3".
 
 ## Important FITS note
 For large mosaics, use uncompressed `.fits` files.
