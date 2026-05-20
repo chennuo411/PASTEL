@@ -1,0 +1,964 @@
+SIMPLE  =                    T / conforms to FITS standard                      BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   95                                                  NAXIS2  =                   95                                                  EXTNAME = 'SCI     '           / extension name                                 MJD-BEG =      60480.096338659 / [d] MJD at start of observation                MJD-AVG =      60480.182767842 / [d] MJD at midpoint of observation             MJD-END =      60480.269196655 / [d] MJD at end of observation                  TDB-BEG =                  0.0 / [d] TDB time of exposure start in MJD          TDB-MID =                  0.0 / [d] TDB time of exposure mid-point in MJD      TDB-END =                  0.0 / [d] TDB time of exposure end in MJD            XPOSURE =             3521.66  / [s] Exposure (integration) time                TELAPSE =            3543.134  / [s] Elapsed time (start to stop)                                                                                                       JWST ephemeris information                                                                                                                              REFFRAME= 'EME2000 '           / Ephemeris reference frame                      EPH_TYPE= 'Predicted'          / Definitive or Predicted                        EPH_TIME=    60480.10665439919 / [d] MJD time of position and velocity vectors  JWST_X  =   -6342509.625378174 / [km] barycentric JWST X coordinate at MJD_AVG  JWST_Y  =   -141337950.0748605 / [km] barycentric JWST Y coordinate at MJD_AVG  JWST_Z  =   -61674397.11800872 / [km] barycentric JWST Z coordinate at MJD_AVG  OBSGEO-X=      57531687.136318 / [m] observatory X-coordinate                   OBSGEO-Y=     -1401498971.5945 / [m] observatory Y-coordinate                   OBSGEO-Z=     -1046606574.2618 / [m] observatory Z-coordinate                   JWST_DX =    29.33142752592896 / [km/s] barycentric JWST X velocity at MJD_AVG  JWST_DY =  -1.0578938654575056 / [km/s] barycentric JWST Y velocity at MJD_AVG  JWST_DZ =  -0.5005693761848539 / [km/s] barycentric JWST Z velocity at MJD_AVG  OBSGEODX=   44.865803742560445 / [m/s] geocentric JWST X velocity at MJD_AVG    OBSGEODY=   10.195238831402188 / [m/s] geocentric JWST Y velocity at MJD_AVG    OBSGEODZ=   -38.08170751901281 / [m/s] geocentric JWST Z velocity at MJD_AVG    PA_APER =   128.52701879228013 / [deg] Position angle of aperture used          VA_SCALE=   0.9999514503038774 / Velocity aberration scale factor               BUNIT   = 'MJy/sr  '           / physical units of the array values                                                                                                     Photometry information                                                                                                                                  PHOTMJSR=   0.9020000100135803 / Flux density (MJy/steradian) producing 1 cps   PHOTUJA2=     21.2009965816298 / Flux density (uJy/arcsec2) producing 1 cps     PIXAR_SR= '2.3322271202e-14'   / Nominal pixel area in steradians               PIXAR_A2= '9.9225000000e-04'   / Nominal pixel area in arcsec^2                                                                                                         Information about the coordinates in the file                                                                                                           RADESYS = 'ICRS    '           / Equatorial coordinate system                                                                                                           Spacecraft pointing information                                                                                                                         RA_V1   =    215.0966162182696 / [deg] RA of telescope V1 axis                  DEC_V1  =    52.80106917712267 / [deg] Dec of telescope V1 axis                 PA_V3   =    128.7512280161915 / [deg] Position angle of telescope V3 axis                                                                                              WCS parameters                                                                                                                                          WCSAXES =                    2 / Number of coordinate axes                      CRPIX1  =       2109.342375315 / Pixel coordinate of reference point            CRPIX2  =      4847.9055388456 / Pixel coordinate of reference point            CRVAL1  =      214.92011350539 / [deg] Coordinate value at reference point      CRVAL2  =      52.886871538089 / [deg] Coordinate value at reference point      CTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               CUNIT1  = 'deg     '           / Units of coordinate increment and value        CUNIT2  = 'deg     '           / Units of coordinate increment and value        CDELT1  =            -8.75E-06 / Axis 1 coordinate increment at reference point CDELT2  =             8.75E-06 / Axis 2 coordinate increment at reference point PC1_1   =     0.78231435709033 / linear transformation matrix element           PC1_2   =     -0.6228838147603 / linear transformation matrix element           PC2_1   =      0.6228838147603 / linear transformation matrix element           PC2_2   =     0.78231435709033 / linear transformation matrix element           S_REGION= 'POLYGON ICRS  214.852575175 52.865180913 214.900345391 &'            CONTINUE  '52.842242080 214.988120722 52.908732797 214.940323673 52.931706848&' CONTINUE  '' / spatial extent of the observation                                VELOSYS =           -29331.53  / [m/s] Velocity towards source                  EXTVER  =                    1 / extension value                                WCSNAMEO= 'OPUS    '           / Coordinate system title                        WCSAXESO=                    2 / Number of coordinate axes                      CRPIX1O =      4842.8871111034 / Pixel coordinate of reference point            CRPIX2O =      2106.2119898539 / Pixel coordinate of reference point            PC1_1O  =     0.62288361949885 / Coordinate transformation matrix element       PC1_2O  =     0.78231451255873 / Coordinate transformation matrix element       PC2_1O  =     0.78231451255873 / Coordinate transformation matrix element       PC2_2O  =    -0.62288361949885 / Coordinate transformation matrix element       CDELT1O =             8.75E-06 / [deg] Coordinate increment at reference point  CDELT2O =             8.75E-06 / [deg] Coordinate increment at reference point  CUNIT1O = 'deg'                / Units of coordinate increment and value        CUNIT2O = 'deg'                / Units of coordinate increment and value        CTYPE1O = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2O = 'DEC--TAN'           / Declination, gnomonic projection               CRVAL1O =      214.92015942411 / [deg] Coordinate value at reference point      CRVAL2O =      52.886870140144 / [deg] Coordinate value at reference point      MJDREF  =                  0.0 / [d] MJD of fiducial time                       DATE-BEG= '2024-06-19T02:18:43.660' / ISO-8601 time at start of observation     DATE-AVG= '2024-06-19T04:23:11.142' / ISO-8601 time at midpoint of observation  DATE-END= '2024-06-19T06:27:38.591' / ISO-8601 time at end of observation       RADESYSO= 'ICRS'               / Equatorial coordinate system                   VELOSYSO=            -29331.53 / [m/s] Velocity towards source                  WCSNAME = 'wcsfin  '           / Coordinate system title                        WCSTYPE = 'not aligned: reference'                                              WCSNAMEA= 'PRE-TWEAKREG'       / Coordinate system title                        WCSAXESA=                    2 / Number of coordinate axes                      CRPIX1A =      4842.8871111034 / Pixel coordinate of reference point            CRPIX2A =      2106.2119898539 / Pixel coordinate of reference point            PC1_1A  =     0.62288361949885 / Coordinate transformation matrix element       PC1_2A  =     0.78231451255873 / Coordinate transformation matrix element       PC2_1A  =     0.78231451255873 / Coordinate transformation matrix element       PC2_2A  =    -0.62288361949885 / Coordinate transformation matrix element       CDELT1A =             8.75E-06 / [deg] Coordinate increment at reference point  CDELT2A =             8.75E-06 / [deg] Coordinate increment at reference point  CUNIT1A = 'deg'                / Units of coordinate increment and value        CUNIT2A = 'deg'                / Units of coordinate increment and value        CTYPE1A = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2A = 'DEC--TAN'           / Declination, gnomonic projection               CRVAL1A =      214.92015942411 / [deg] Coordinate value at reference point      CRVAL2A =      52.886870140144 / [deg] Coordinate value at reference point      RADESYSA= 'ICRS'               / Equatorial coordinate system                   VELOSYSA=            -29331.53 / [m/s] Velocity towards source                  FITNAME = 'tweak3  '                                                            NMATCH  =                   48                                                  RMS_DEC = 4.15772113626644E-07                                                  RMS_RA  = 5.47850757470769E-06                                                  CRDER1  =  5.4785075747077E-06 / [deg] Random error in coordinate               CRDER2  =  4.1577211362664E-07 / [deg] Random error in coordinate               CD1_1   = -6.8452506245403E-06 / partial of first axis coordinate w.r.t. x      CD1_2   = 5.45023337915262E-06 / partial of first axis coordinate w.r.t. y      CD2_1   = 5.45023337915262E-06 / partial of second axis coordinate w.r.t. x     CD2_2   = 6.84525062454038E-06 / partial of second axis coordinate w.r.t. y     ORIENTAT=   -38.52703309299636                                                  DATE    = '2024-06-24T00:00:56.095'                                             ORIGIN  = 'STSCI   '                                                            TIMESYS = 'UTC     '           / Time scale                                     TIMEUNIT= 's       '           / Time units                                     FILENAME= 'JWST_NIRCAM_MULTIPLE_F277W_grp0_drz_i2d.fits'                        SDP_VER = '2024_1a '                                                            PRD_VER = 'PRDOPSSOC-066'                                                       OSS_VER = '9.3     '                                                            GSC_VER = 'GSC30   '                                                            CAL_VER = '1.12.4  '                                                            CAL_VCS = 'RELEASE '                                                            DATAMODL= 'ImageModel'                                                          TELESCOP= 'JWST    '                                                            HGA_MOVE=                    F                                                  PWFSEET =     60479.3715427662                                                  NWFSEST =                  0.0                                                  COMPRESS=                    F                                                  TITLE   = 'A NIRCam Pure-Parallel Imaging Survey of Galaxies Across the &'      CONTINUE  'Universe'                                                            PI_NAME = 'Morishita, Takahiro'                                                 CATEGORY= 'GO      '                                                            SCICAT  = 'Galaxies'                                                            DATE-OBS= '2024-06-19'         / ISO-8601 time of observation                   TIME-OBS= '02:18:43.659999'                                                     OBS_ID  = 'V04291007001P0399052907201'                                          VISIT_ID= '3990526001,3990532001'                                               PROGRAM = '03990   '                                                            OBSERVTN= '529     '                                                            VISIT   = '001     '                                                            VISITGRP= '07      '                                                            SEQ_ID  = '2       '                                                            ACT_ID  = '01      '                                                            EXPOSURE= '1       '                                                            BKGDTARG=                    F                                                  TEMPLATE= 'NIRCam Imaging'                                                      OBSFOLDR= '4291007001'                                                          ENG_QUAL= 'OK      '                                                            ENGQLPTG= 'CALCULATED_TRACK_TR_202111'                                          VISITYPE= 'PARALLEL_PURE'                                                       NEXPOSUR=                    1                                                  INTARGET=                    F                                                  TARGOOPP=                    F                                                  TSOVISIT=                    F                                                  EXP_ONLY=                    F                                                  CROWDFLD=                    F                                                  TARGPROP= 'UNKNOWN '                                                            TARGTYPE= 'UNKNOWN '                                                            TARG_RA =    214.8947644730872                                                  TARG_DEC=   52.868090264021184                                                  INSTRUME= 'NIRCAM  '                                                            DETECTOR= 'MULTIPLE'                                                            MODULE  = 'MULTIPLE'                                                            CHANNEL = 'LONG    '                                                            FILTER  = 'F410M   '                                                            PUPIL   = 'CLEAR   '                                                            PILIN   =                    F                                                  OPMODE  = 'NONE    '                                                            EXPCOUNT=                   10                                                  EXPRIPAR= 'PARALLEL_PURE'                                                       EXP_TYPE= 'NRC_IMAGE'                                                           EXPSTART=   60480.096340140975                                                  EXPMID  =    60480.18276784248                                                  EXPEND  =    60480.26919665509                                                  OSF_FILE= '2024171T061037597_003_osf.xml'                                       READPATT= 'MEDIUM2 '                                                            NOUTPUTS=                    4                                                  NINTS   =                    2                                                  NGROUPS =                    9                                                  NFRAMES =                    2                                                  FRMDIVSR=                    2                                                  GROUPGAP=                    8                                                  DRPFRMS1=                    0                                                  DRPFRMS3=                    0                                                  NSAMPLES=                    1                                                  TSAMPLE =                 10.0                                                  TFRAME  =             10.73677                                                  TGROUP  =             107.3677                                                  EFFINTTM=            880.41514                                                  EFFEXPTM=              3521.66                                                  DURATION=             3543.134                                                  NRSTSTRT=                    0                                                  NRESETS =                    1                                                  ZEROFRAM=                    T                                                  DATAPROB=                    F                                                  SCA_NUM =                  485                                                  DATAMODE=                   28                                                  SCTARATE=                  0.0                                                  PRIMECRS=  0.07339697316981866                                                  EXTNCRS =  0.21997621717004776                                                  SUBARRAY= 'FULL    '                                                            SUBSTRT1=                    1                                                  SUBSTRT2=                    1                                                  SUBSIZE1=                 2048                                                  SUBSIZE2=                 2048                                                  FASTAXIS=                   -1                                                  SLOWAXIS=                    2                                                  PATTTYPE= 'NONE    '                                                            PATT_NUM=                    1                                                  NUMDTHPT=                    1                                                  XOFFSET =                  0.0                                                  YOFFSET =                  0.0                                                  APERNAME= 'NRCA5_FULL'                                                          PPS_APER= 'NRCALL_FULL'                                                         VA_RA   =   214.90035226671986                                                  VA_DEC  =    52.87160590161752                                                  BARTDELT=   47.940486297011375                                                  BSTRTIME=   60480.096895007715                                                  BENDTIME=    60480.11752554242                                                  BMIDTIME=    60480.10721027506                                                  HELIDELT=    51.44951913971454                                                  HSTRTIME=    60480.09693562152                                                  HENDTIME=     60480.1175661555                                                  HMIDTIME=    60480.10725088851                                                  FAM_LA1 =                    0                                                  FASTEP1 =                    0                                                  FAUNIT1 =                  0.0                                                  FAPHASE1= 'NULL    '                                                            FA1VALUE=                    0                                                  FAM_LA2 =                    0                                                  FASTEP2 =                    0                                                  FAUNIT2 =                  0.0                                                  FAPHASE2= 'NULL    '                                                            FA2VALUE=                    0                                                  FAM_LA3 =                    0                                                  FASTEP3 =                    0                                                  FAUNIT3 =                  0.0                                                  FAPHASE3= 'NULL    '                                                            FA3VALUE=                    0                                                  GS_ORDER=                    1                                                  GSSTRTTM= '2024-06-19 00:13:13.1450000'                                         GSENDTIM= '2024-06-19 00:17:15.8230000'                                         GDSTARID= 'N5MV003729'                                                          GS_RA   =    214.8380254809164                                                  GS_DEC  =    52.90289125168248                                                  GS_URA  =          0.022605069                                                  GS_UDEC =         0.0242865048                                                  GS_MAG  =    13.66682052612305                                                  GS_UMAG =  0.01466813031584024                                                  GS_V3_PA=    128.5679021551518                                                  PCS_MODE= 'FINEGUIDE'                                                           CRDS_VER= '11.16.21'                                                            CRDS_CTX= 'jwst_1241.pmap'                                                      R_AREA  = 'crds://jwst_nircam_area_0311.fits'                                   R_CAMERA= 'N/A     '                                                            R_COLLIM= 'N/A     '                                                            R_DARK  = 'crds://jwst_nircam_dark_0424.fits'                                   R_DISPER= 'N/A     '                                                            R_DISTOR= 'crds://jwst_nircam_distortion_0306.asdf'                             R_DRZPAR= 'crds://jwst_nircam_drizpars_0001.fits'                               R_FILOFF= 'crds://jwst_nircam_filteroffset_0007.asdf'                           R_FLAT  = 'crds://jwst_nircam_flat_0621.fits'                                   R_DFLAT = 'N/A     '                                                            R_FFLAT = 'N/A     '                                                            R_SFLAT = 'N/A     '                                                            R_FORE  = 'N/A     '                                                            R_FPA   = 'N/A     '                                                            R_GAIN  = 'crds://jwst_nircam_gain_0097.fits'                                   R_IFUFOR= 'N/A     '                                                            R_IFUPOS= 'N/A     '                                                            R_IFUSLI= 'N/A     '                                                            R_LINEAR= 'crds://jwst_nircam_linearity_0052.fits'                              R_MASK  = 'crds://jwst_nircam_mask_0063.fits'                                   R_MSA   = 'N/A     '                                                            R_OTE   = 'N/A     '                                                            R_PERSAT= 'crds://jwst_nircam_persat_0021.fits'                                 R_PHOTOM= 'crds://jwst_nircam_photom_0157.fits'                                 R_READNO= 'crds://jwst_nircam_readnoise_0266.fits'                              R_REGION= 'N/A     '                                                            R_SATURA= 'crds://jwst_nircam_saturation_0097.fits'                             R_SPCWCS= 'N/A     '                                                            R_SUPERB= 'crds://jwst_nircam_superbias_0220.fits'                              R_TRPDEN= 'crds://jwst_nircam_trapdensity_0004.fits'                            R_TRPPAR= 'crds://jwst_nircam_trappars_0002.fits'                               R_WAVRAN= 'N/A     '                                                            S_WCS   = 'COMPLETE'                                                            S_CHGMIG= 'SKIPPED '                                                            S_DARK  = 'COMPLETE'                                                            S_DQINIT= 'COMPLETE'                                                            S_FLAT  = 'COMPLETE'                                                            S_GANSCL= 'SKIPPED '                                                            S_GRPSCL= 'SKIPPED '                                                            S_IPC   = 'SKIPPED '                                                            S_JUMP  = 'COMPLETE'                                                            S_LINEAR= 'COMPLETE'                                                            S_OUTLIR= 'COMPLETE'                                                            S_PERSIS= 'COMPLETE'                                                            S_PHOTOM= 'COMPLETE'                                                            S_RAMP  = 'COMPLETE'                                                            S_REFPIX= 'COMPLETE'                                                            S_RESAMP= 'COMPLETE'                                                            S_SATURA= 'COMPLETE'                                                            S_SKYMAT= 'COMPLETE'                                                            S_SUPERB= 'COMPLETE'                                                            S_TWKREG= 'COMPLETE'                                                            TCATFILE= 'jw03990529001_07201_00001_nrcalong_cal_bbpn_cat.ecsv'                NDRIZ   =                    2                                                  TEXPTIME=              3521.66                                                  RESWHT  = 'ivm     '                                                            PIXFRAC =                  0.7                                                  PXSCLRT =    0.503232642030805                                                  BKGMETH = 'match   '                                                            BKGLEVEL= 3.35741928019209E-05                                                  BKGSUB  =                    T                                                  LONPOLE =                180.0                                                  LATPOLE =      52.886871538089                                                  WCSNAMEB= 'tweak3'             / Coordinate system title                        WCSAXESB=                    2 / Number of coordinate axes                      CRPIX1B =       2109.342375315 / Pixel coordinate of reference point            CRPIX2B =      4847.9055388456 / Pixel coordinate of reference point            CUNIT1B = 'deg'                / Units of coordinate increment and value        CUNIT2B = 'deg'                / Units of coordinate increment and value        CTYPE1B = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2B = 'DEC--TAN'           / Declination, gnomonic projection               CRVAL1B =      214.92011350539 / [deg] Coordinate value at reference point      CRVAL2B =      52.886871538089 / [deg] Coordinate value at reference point      CRDER1B =  5.4785075747077E-06 / [deg] Random error in coordinate               CRDER2B =  4.1577211362664E-07 / [deg] Random error in coordinate               MJD-OBS =              60480.0 / [d] MJD of observation                         RADESYSB= 'ICRS'               / Equatorial coordinate system                   VELOSYSB=            -29331.53 / [m/s] Velocity towards source                  CD1_1B  = -6.8452506245403E-06 / partial of first axis coordinate w.r.t. x      CD1_2B  = 5.45023337915262E-06 / partial of first axis coordinate w.r.t. y      CD2_1B  = 5.45023337915262E-06 / partial of second axis coordinate w.r.t. x     CD2_2B  = 6.84525062454038E-06 / partial of second axis coordinate w.r.t. y     WCSTYPEB= 'user-defined'                                                        RMS_RAB = 5.47850757470769E-06                                                  RMS_DECB= 4.15772113626644E-07                                                  NMATCHB =                   48                                                  FITNAMEB= 'tweak3  '                                                            END                                                                                                                                                                                                                                             <aã<√<Ò©<µZ<	<	î<	4
+<
+˜<<¯(<Sß<Lì<≤=<ÄP<<ô<…‚<	ÙÙ<;<‚X< u<	{*<≥„<
+«–<"c<ñB<ﬁâ<≤5<…¢<Ó≥<üá<È<-∫<^‘<Æ<<
+∑‰<Ì–<Ω<≥N<lb<
+Ω
+<Rk<ˇœ<∏Í<Ä<
+°^<
+p˛<g<K<ô<Ê§<JØ< <	ñV<˙Y<Yp<
+–©<
+<
+ã±<¨T<”ä<	ôq<∏ó<¬’<¯)<cÅ<-ò<r<	ﬁá<
+ñÙ<Ôµ<ã‘<î¸<	€ò<4O<
+=’<¡-<
+Ωî<gÕ<°<µÙ<å2<	T<Ÿa<åÎ<-ç<ùû<Í\<äF<	aã<f<“<Ó<£û<›e<§y<)˝<öS<»<.ä<Ç=<^m< Z<
+†:<á’<¡È<eH<
+≠Á<Lt<
+<
+„ƒ<a±<C<ˇ<
+*≤<aÛ<Y<nF<‹‘<43<\d<◊(<a[<	J'<è<IÖ<Zê<_ÿ<£4<
+eC<¶P<	Â<
+pä<W<L)<eÄ<∞´<EÙ<	≥<<<
+.1<}b<v< <?B<{Í<iÃ<uS<	ùj<Ã<†¿<
+à5<o¡<
+‘ª<_<ëX<ºæ<h<ç<y¥<ΩÒ<Ê¶<˚Y<	ªæ<
+Ï
+<AÃ<ˆ< Ú<	°<
+÷ô<	ÿg<Å∑<
+¬ˆ<æv<RX<çv<)¥<˚<ﬂa<äT<L<ûw<c<æl<
+mÛ<=⁄<WΩ<(æ<.Ã<{6<!∑<ô<§1<ËX<+Å<œ2<ª»<I{<
+¿Œ<o˚<`Ò<$Ï<
+‚è<Å<	Ï\<Ó</„<£æ<kH<	c9<
+|<Ê(<<¿I<)0<Ï<§î<(><
+wì<
+Òb<‹Õ<jÍ<—<
+ñŸ<u“<£o<
+ØH<ñ‹<
+œK<	—™<ÚN<T<</<
+O¶<‰Ò<	#k<Ò3<ˆ<
+™ < Q<	Æ<„Z<	∑Ë<H<Ø!< <¨y<Z£<
+m%<„,<	≥8<`∂<ˆ…<
+5<ê<\Ì<v.<øß<
+⁄T<˚-<Tà<àÒ<
+Xâ<Ωº<Ÿ¸<	‰ÿ<
+ú<g<˘Y<Vx<G√<i≈<
+[ò< √<	á<	G*<
+ãë<’é<<
+b<ã˚<”<Ÿl<
+)<
+“"<	
+<€Å<£Q<Æ<≥<@ë<Æ<ß<üŒ<◊ÿ<Ü…<µ∏<ßÖ<É
+<¿¥<kl<5∞<_∑<ëB<˙¸<	¨z<–<ºZ<¬ˇ<h˙<òy<ª.<†<Õu<…€<Lò<Bë<÷ø<
+Ï<
+Ÿ<	⁄Ä<
+ﬁ‹<Î<t!<
+ıF<…p<Ù<gG<ÅL<‚‚<
+yº<
+â<	ﬂ:<	ı}<∂X<%–<√<	Se<>‹<”z<
+ºﬂ<ìx<é<
+pï<„K<
+Ó<<1ö<	C©<Ω9<l{<
+…”<Ì<
+`<6˙<U˚<Û‡<
+ô»<ò<u]<	ÂŒ<
+≈Y<Ê<Z‰<Ò˚<B_<œé<
+v±<
+Íj<	PÖ<	Œ<
+mu<Ÿà<ŒÜ<	˘‹<M<nm<ÙY<	ÿ<
+´‚<	Ë<;$<;‡<˝¿<J<gõ<ÓP<º<™Â<3<$<#$<ıá<∂é<Èd<áx<;<˝<G<å¥<ã¬<m?<U6<±%<Q`<q<L<]°<†ó<‹=<
+¨<Ñh<=n<J<
+ì<3+<çπ<Y√<E}<
+¯î<R∏<ˇ!<
+l_<Y5<≈?<ûb<ﬁb<…<‹g<\<	†<	*Ë<
+æ<›4<“‡<≠∆<
+÷<à÷<πä<DÑ<
+U<
+zº<
+«”<0–<
+Ñò<	Ó{<V»<	"Y<Ú,<ˆk<Ù/<«f<<X<
+ñ]< <aΩ<
+-.<
+Wõ<œ˛<ò=<ÃF<w≤<r0<"<™ç<
+ø<∫Â<g#<ö<Ò<ıÄ<u<Ìè<%€<
+p0<ı)<M¬<i<
+˙î<	—<	‘\<
+u\<	u¨<)ª<˙<Ñl<°<<=˜<-,<
+v»<∆<ô©<Ç<J‡<˛Ë<
+Á+<	œY<JB<\è<Œ<w∆<
+œZ<
+ìt<xo<ì‡<
+sR<ìs<›<	ºf<
+ü§<„<NÚ<µ{<
+;B<
+Ê7<Äi<<®< √<*<
+º®<5Ω<≤ <
+“n<–$<!¢<p_<*C<ç€<ŒÕ<
+P£<∂)<„≥<\Í<˜÷<
+>Û<c_<∞c<	µê<	J„<a•<	: <çp<M«<H÷<^¯<o<
+–‡;ˇRﬁ<»q<
+!e<
+”„<_b<Ú†<÷È<pÊ<“Ï<ö%<˛Ã<
+9–<§I<eΩ<©< K<O•<3Ä<QX<è˛<	≠w<	«<©n<5<
+èÿ<	Oé<	oÒ<
+ <	"í<Ö<(…<åv<cﬂ<1Ñ<
+Û˝<wö<	∏Ò<Ã€<•<Uƒ<·ã<{T<ÃÁ<
+ä6<<
+ÀÏ<÷—<[r<ÊÛ<	P«<	ÛÊ<	ªî<õæ<ŸG<ZÄ<	Ã<˝”<	MF<~T<	a<
+πÖ<ÇM<Vj<T<
+6C<
+‹ò<&<	≠<
+ÙI<i<	ı/<r_<	Y<eµ<aò<	á{<
+™s<«ö<
+®C<í<
+q.<.<\ö<VÌ<
+‹I<
+“<›b<
+†”<¢Ë<5∆<Ïh<5<€f<Xà<
+êO<^u<
+≠ç<	%G<»<è›<0©<	!<
+Û^<'‹<áV<B:<
+∏<	f<©ü<
+Z√<
+t)<˜1<™—<b„<	Ÿƒ<		I<–<m¨<	ã}<
+‡E<
+Ìê<˛<k<
+6<
+˛<ﬁè<!<;”<w'<ç’<	ˇ@<
+<
+EŸ<
+iû<Eó<
+ôŒ<	◊[<
+fÿ<
+¬≤<Ps<—`<
+jê<	(⁄<5k<GÆ<
+^‘<U@<Œ<D<XÇ<e<
+?<
+Ñ:<#¬<öø<ÇÕ<ªÀ<ìâ<Ó[<x	<	Œ<O§<(ù<…ˆ<åó<µú<ä’<—\<)|<π«<·∞<
+≈<	Ÿ<Ë<Vﬁ<
+X<i«<J<Dl<
+üp<
+"∫<ÕW<
+ë˛<Âs<£8<l <ßò<Xà<B€<
+ãQ<M°<Ws<	π<h<kÃ<}`<ƒN<
+’µ<ãÖ<¢x<π≠<
+∆<
+<	 <
+â˘<
+L9<G™<Ñf<ÚÎ<	LÖ<ñ@<2¿<â<	W˘<
+‰∫<A<)á<:t<3€<
+˙z<π<§<).<d6<√¯<
+M]<
+PÃ<
+◊<	°˝<™≤<
+Q<	(<
+µf<$D<zg<jr<›6<t˘<	:< I<
+‘Â<œ<&L<Ñ”<7q<√µ<	
+<	∂<
+˙∆<	;<#£<
+•x<÷4<‚˘<cP<l≠< ;<	 =<hß<ïÿ<˘⁄<0”<›é<´à<[<y<ÖÕ<K1<
+:Ô<	9X<
+¥k<wa<”ò<ºi<
+qH<
+À<~ì<<dﬂ<]e<Á˛<…~<<∞7<ÕÄ<‹†<ír<∫W<%\<‘¸<≤á<D1<~<
+2€<
+'é<a(<1≤<9ı<¯<Ω¢<
+±Ã<7˜<sm<ü<W†<	µx<¸ñ<O⁄<C9z<
+ÎÖ<˘ı</<Û7<¬E<h±<ÃD<%N<ır<°O<xv<€ˇ<ÉÌ<Kù<	†<
++Ã<	oA<ÙK<)¥<2<ë<
+≈<1û<¬5<	q<
+Å< @<;<ÿ <~º<¢í<÷Å<ﬂÛ<	Ü_<«ù<cY<‚¢<q{<¥b<.<ºK<ﬂO<ø¯<ç˜<	Ë˚<<:]<⁄<	‘.<
+q\<V<°¸<]Ñ<Ù<
+i•<‰<
+U<f≥<…ñ<@`<
+ú<
+ˇ2<ﬂ∂<
+È<ZÎ<W˛<›∆<ﬂÀ<˙T<∏¶<ÊF<”‚<æ1<ﬁ<:]<›<=@<u*<ﬂ<
+f—<
+i<ªá<8a<DÆ<„<—<
+≤<
+¸ì<:é<øf<	e_<
+˝e<	<yÌ<F˛è<<Œ2<¶<<3<Ñq<…Ë<b<∏…<f≠<_£<Âà<^ô<»<	Ãn<
+P∞<
+3~<	…I<Í®<Í<®C<
+q-<˛+<ú\<	òÏ<@Ä<◊&<ÔÅ<ã<jN<ÿW<r¥<Rõ<&<}±<˚c<D@<ê¬<Q≤<tX<£R<Ëc<
+‰N<
+ﬁá<
+Pü<|m<·ù< ¯<…w<
+ÒN<	í.<◊<¬œ<	
+Ÿ<I<Bp<TÅ<Ã1<
+C˚<
+Å¸<@¿<ıJ<lÑ<ØY<ÅO<{/<’s<zú<nˆ<‚Ç<˘∫<@~<™<_<<•Z<ç1<R&<
+r¶<	r∫<2<h<#™<
+å<
+x„<5Î<n<ws<
+b^<Ä<°<m<e<C<<GH<o<'`<DÁ<qÜ<u—<Ou<
+≈0<Í<Ü<>à<ö≈<ô~<9∑<œ<	Ä<	¶I<7.<Úñ<,¥<å<p$<
+r<ﬁ≥<-*<	Ò<
+˛·<5<e≤<Ÿ¡<yS<“><“&<	´<ù
+<*#<Ä,<°[<)<	f<˝{<i%<W<	I<Kd<
+≈å<
+Ø@<#Æ<›∏<ü¯<	u∑<ˇá<sÅ<=Ú<é<u<∆F<∂Å<âK<	ÖC<	Î\<3”</X<Ñ
+<¿£<¨<ÀΩ<"¿<r»<d-<3ï<"w<\É<Ã¿<¨›<]~<_<ƒ<
+^ò<	Sv<è5<«d<,ò<
+ Í<
+l<R£<Ëj<“¸<
+Uë<ZV<X‹<©â<πÙ<ê<âµ<ea<8¢<èü<yN<P“<VW<Lv<
+ï©<Ç]<’<÷„<+<<Gˆ<¯	<òÕ<c√<Èj<<˙õ<êV<_b<6Í<s<MÇ<
+¿<
+õ©<®ˇ<Œ	<$ê<ó~<N
+<_8<Ze<ô´<
+ Ô<	Ç<<N<	g <
+Ù<
+ÖÙ<j¡<Lp<<Ò·<	Y<vL<XR<<	><Ä®<
+g<cÊ<p<8q<öv<ÖÊ<R˝<‰Q<ê<op<‘<⁄±<⁄O<, <r‹<≈ï<Ü$<tn<W}<=<-<K<Nµ<	Ÿ<
+∂<∆<£<
+<)T<o<˜ñ<í=<`t<«5<bt<ÑM<êæ<øÆ<,<jb<È&<	j<
+F∑<*≥<l<"}<Ó&<^0<
+b<’<
+˘<
+œb<	 Æ<Oˆ<	N6<	d<
+·d<	|º<	⁄s<
+˘<vÊ<Ÿ<
+èÃ<
+q<
+V<
+ <ﬁV<˘<Ôë<≤é<"ﬁ<r<Ç»<¬ı<Ö4<L<3+<ÕÑ<
+®<ﬁR<
+™Ò<Ωé<◊K<$∫<=§<Ë<’<Nñ<oŸ<	›	<*œ<
+âÓ<,<^W<k<n=<ÕY<ˆÊ<$R<›<Q·<j˜<Ã–<]8<ü<J]<‹<b<|⁄<ë‚<æ˚<Dü<*õ<i<’<í<øˇ<™<<ê<
+x<Œ"<®^<	Á§<8≤<ºA<T<eı<w<<∏<Üˇ<§E<^û<öÇ<`z<u√<ﬁ6<ﬁI<	’—<P<dQ<Ô<üN<‡l<
+]<
+Á<
+ﬁƒ<
+≥?<	Àr<6<	x≥<Å<+7<	Ü€<
+∞<~¿<3><ya<
+<	fx<
+j„<
+#&<ø<
+ZÖ<D¥<ø€<íË<	˜W<
+‹S<(b<íå<b˜<À<m”<
+Ωw<®<K™<	ŸÆ<Â <∫<3<≥â<w˜<À∫<
+í<cÁ<O@<
+
+'<3;<	5C<(~<À¿<±®< Õ<TJ<Á•<ùÎ<gö<êm<–<◊<tM<4œ<#í<KX<§<ÿ¢<4ˇ<„˛<tº<Á}<”z<‚k<!€<,]<
+tñ<Õ£<R¨<ùŒ<“√<
+Ï1<Ze<‘<Ô<Y<Ï§<ºö<rÀ<Ih<I∞<	äj<	Ó<ö¨<'G<wÉ<&ƒ<
+Ü`<◊è<”∏<	˘ÿ<‚¯<
+<ÊF<™©<X<Œ∏<	yΩ<+Ë<T<”»<Ök<
+Ÿ<1i<≈<®<	∑Q<ﬁy<
+–∆<*Ã<
+’Q<	œ><
+wú<Î<ì<—à<	PÙ<ó5<
+jê<A˛<Wœ<C1<¯v<–K<¨p<Ùö<8-<£7<ô≠<øè<#<Ï><
+Ú√<
+WW<6ú<Y2<íÏ<£X<_$<≥[<
+ı<Fí<âË<‹<˙œ<…<fÃ<´‘<$N<ûœ<π”<
+ªö<≤W<[<ﬁâ<ú‚<D‚<‰Ú<E¯<>∂<ﬁ]<
+tR<C<`<¬U<ﬂP<
+ªƒ<8î<é<ßÆ<<.‰<ºk<iÄ<;T<¬ß<	5¬<	’(<	N—<Ÿ∞<2<H≥<
+Ræ<‹`<Ë<<
+„<ë6<õó<Æ~<Å≤<Z\<æY<	;Ø<‡≠<jê<=6<Ñ&<
+ÉÖ<Ÿπ<	6'<8v<	’<ZÙ<."<Ï¡<’_<Ú‡<–<|Ã<ù<y∞<ê<±¬<»ò<`Å<	˛œ<
+C’<kW<
+®Í<¿<¶<%Ì<~Ó<#< t<·<ﬁ¸<
+≥<<
+`/<
+xF<—O<d¥<ö„<≈§<ﬁä<<
+<Æ<˙w<†d<%®<Ü¥<vÂ<Ëi<ó<π <√<hj<IÜ<Pı<·˜<ﬁ˙<
+Ä¿<ÍØ<˝Æ<∑ô<
+úJ<
+ ã<q˝<p><≥4<‡5<
+Íx<ùË<Êv<R<2Ñ<»<	’<ÈÃ<n¥<û˚<‰*<Z”<@ﬂ<é¨<dÅ<à¯<ö<√ö<y›<d!<)<Ú∞<‚<	¡ú<≈à<ºÍ<l<Â¢<ÔÇ<GŸ<S<	¨ù<
+ñ£<	çÃ<»√<
+<ÒÈ<CÁ<ã¢<Í¡<	Öƒ<<z<	¯<
+Z,<‡Ã<9ò<
+ô‹<	π\<€<ø\<4<4º<äÌ<¸<Xg<î‹<é*<√p<Ø€<˚@<†ﬂ<s<‚˜<‘Ù<˜˜<‰Ù<Œ<Æâ<°µ<$¨<Ø·<›¥<
+ÏN<Dü<Çå<qö<Ò<	<):<è<=¸<<≤X<¢{<
+]~<	è<	<–˝<
+Ü4<	œÑ<Ä†<¢÷<Ï<∆î<
+ê<˘B<N—<,˙<°<
+Ê¯<	'<ôˇ<|<◊$<p"<Z7<[Á<m2<{5<)<IÂ<LR<x<á≥<·<°J<Î<	–Á<˜+<S@<yÕ<ë<Íº<¡<
+“î<	–ü<3<	∑ø<ëô<	?J<*q<_<8 <	n1<	¸r<I†<9<	«‚<
+®<{'<ä<Ö<	ÍV<i0<<6ﬁ<Âá<íÙ<õ‚<§Á<	#<ay< <+N<\/<j$<*A<9ñ<Â≠<úi<Fú<$¬<¥Ù<
+Ωi<*ß<ub<
+Á<
+2µ<zì<ı<!<˘:<	S<	}7<ıƒ<@<	´<ú<æ‘<úv<+M<ˇn< ∂<ÙN<3p<Ω<M†<{<‚ˇ<
+∂V<¢‚<	É%<	"j<zG<Mß<‹<
+äˇ<
+∏©<Ê<
+(<˜<¸∂<xf<@ﬂ<…≥<E<ï|<∆< ÷<5°<	¶v<'<ú`<
+«z<B0<	ï<	∞ <†><Ò∫<’°<	0˛<
+aõ<	 s<j	<Å<°<
+Z%<y6<Re<å<ä≠<V<»J<
+@}<
+Î(<Ú<
+ﬁ<
+(Ω<
+»É<f‹<j¨<»|<
+
+<d<*í<
+ÿ<ﬂ<O1<¸ﬁ<<K<bx<lõ<a…<v<◊[<È<F5<Ê<_‡<<G©<	≤M<	o<°<aê<áâ<î÷<ˇ´<uv<µ2<ó<	g(<Âø<#J<Î"<{ñ<K∂<B<‚<∞=<6˜<F;<ê£<˙Â<
+–˘<¬Ô<	ì¶<ª<3L<~<d-<
+f∑<
+.¯<¨“<
+ô¿<Y<Â<≤ <NΩ<†h<îk<	 ∏<èz<à<˚ë<
+ì<û<p|<
+ØÛ<
+‹/<	H<	Ñ∆<fŸ<Û<‡<ﬁŸ<
+<	Zô<¡ˆ<á<Sˆ<
+!<4J<aX<Œî<i!<@}<ï™<	‰D<rö<]–<	Iﬂ< <µ±<å<
+4ß<E<*T<¶‚<ñÑ<9<≥Ê<#Ç<"<Ãè<ÃI<
+¸b<	Zï<FÔ<«S<•<ù≤<a-< <7ë<”z<o<Hﬁ<¥<å<l<E'<
+·˛<Gì<v5<G¥<	1Z<6ˆ<
+<¨~<Í–<µ0<	®I<
+tÄ<´j<
+Oπ<^Å<ÿ<
+2<Ö<	u∑<ªÒ<„à<
+Äˇ<Ã<<9®<7Z<	¥<j≈<H<r§<Mf<{e<	œ<	!<Äq<%Â<ıÇ<\<Ñ<ü-<Eù<hœ<\U<iè<‡[<[‚<8º<kq<ˆU<à8<	Ê<
+ÑÍ<
+ªC<	r¯<Å•<^∏</`<	qË<g<º8<<xê<öU<√3<-<¸®<
+*H<Ÿè<
+M<§¬<Îs<v<⁄< „<‘-<	n“<jç<8<BT<i™<	·<Já<	°<‚Ü<:z<Û`<kd<,Ê<ú <_Ã<eœ<Ô< õ<€ˇ<ë<nZ<à<6<Ωz<d∆<	.„<√F<	ÅP<¢ñ<0<Ω$<	ã€<
+<
+<G<
+î<8ﬂ<ë?<	≈< ó<	Ñ<±˜<–¯<
+^E<‘*<X<Ö‡<
+0n<Øc<
+◊“<h<Ø<˝§<’ä<ßk<O<ä<<®h<«“<V<0â<*Ë<µ˝<£Ÿ<à<:ê<⁄≠<Ñ(<∑O<m¿<Úb<	9æ<
+¬j<
+˝U<ÓO<0<=<	ñ<
+ï<∂ù<	Jv<“O<ÿÄ<‡<ãú<˝ì<ÿ¸<Ê¸<$<ñÏ<	•’<bB<.<òÇ<B∆<À!<”<
+¶z<	ÊN<÷"<a<<!<	ÄW<"ï<î«<‚â<„€<,œ<hº<P´<n<éñ<_G<∂®<µ<Y∆<Á<?<	õÑ<^´<ˇI<|Q<	Zˇ<QÖ<
+o <
+€ê<˙â<	Ûp<1/<`Ì<îF<
+$	<∂<ó”<	˙o<O<	´2<ƒò<'<¢u<≠Ó<Î8<â™<ŒÄ<3Ì<B<
+6C<¡<ï<‰Í<ﬁ<E«<4<9Ñ<ÚΩ<ñ'<I–<Ôx<Ä<	Ñ•<Ù8<
+W<"ç<,<$H<
+˚Z<	Û<;)<gg<‚¶<ë^<
+ï<	∏<
+Ãw<.<äa<†0<è<5Æ<ˇ<˙Ñ<	¥ï<
+F+<dÏ<pê<L¥<Ë<AÂ<Œ<l‡<K˘<4_<
+›Æ<	«‰<	Q<Çp<ﬁ†<	‹á<ª≥<H‚<
+≈ç<5(<ßﬁ<‚§<
+é¬<
+ó¨<º<<–R<e“<qe<¡r<ô˜<6B<˜< <JÓ<n<	úz<ù«<
+2/<
+pú<‡¡<	˙%<I<û•<“™<	¸i<9<jC<	Œ—<!S<	™Œ<Io<äK<€9<’<—q<kı<‹®<h¬<K8<&<	€¬<Ò<]B< ∑<†<>≈<Uﬁ<_,<[c<ø—<∏<å^<	Hs<Jˆ<	‚e<U‡<◊<‰ƒ<
+Œ <	„
+< ‘<y‹<	dü<√v<	~,<	0û<
+√<ä≈<Ûg<(<Ï<G˛<é◊<	êH<¸Ö<≤*<	¿ò<D<ê°<3_<å⁄<ﬁ<§»<	vn<	‚°<	Nñ<Í◊<M\<*‘<	<˜C<†p<€§<	;}<≠<iÇ<><
+∏<Á<V‚<jö<ÉË<©Œ<
+ﬂz<Ó®<x<
+Yñ<WÈ<<	˚í<><2<	‹¥<Ó≥<ÄÍ<	˙≥<
+!ª<∏x<Ur<Ä<b≠<òh<HΩ<
+˙Ë<	—b<	™<
+Àç<H∞<:<Ç‹<¡<	·f<Öœ<pä<î<(1<ì≥<¯ô<Áx<|Ë<ˇB<|<«H<>⁄<‹<˛ <∑¶<0W<ÕÛ<5t<∞‹<Êh<†<
+œ◊<
+àü<~ê<	·j<˙,<	ﬂ:<	©<[!<	KË<
+í!<√“<LÈ<
+JÄ<aï<g	<
+_Ä<›∫<!J<
+óA<®p<d<Õ‹<∑π<n<<}<º≠<‚=<
+Á<	¡√<	¿÷<êﬂ<ˇ4<∏É<^<í<	G…<ΩÕ<∞—<
+ß˚<qd<˘Á<T/<V<È¢<÷Ã<
+ f<X<e&<
+™°<Ññ<7@<
+<"ã<{V<	¡Ù<W<|ÿ<	˙Ï<	¯„<íΩ<M<Ó<¿ﬂ<my<„!<GD<	„ü<	6K<
+KU<
+ŸŒ<
+Ù<´C<8<
+ﬂ<ªy<Â≈<DÓ<Fu<å|<»Ó<˘3<pﬂ<Ä‹<‹%<æ<ôÜ<e<Ôø<§<¢\<pó<uË<ûÀ<ÈÒ<á˚<
+»9<
+ãπ<ÇH<	òü<Î<
+` <Ÿ˙<	@d<	6á<
+I <
+k}<
+™“<ëö<	¨G<|ä<ÁL<=]<^v<Å‹<ïé<⁄≥<e|<8ì< 	<s\<H3<;ù<:<
+>Œ<
+yÏ<Ø<V%<±©<‹ <m‡<ﬁ»<8Ü<Ö¿<
+Ñ<¬∂<ºö<~< <´%<	∆Å<
+<?<i<#<¬<≤g<^/<	(–<	¬?<ﬁ<	"å<ü◊<0<
+<ïÈ<p<M˘<ü<s∫<	ä<zÈ<“B<%°<%H<»<Îì<uÔ<'Ò<w†<ÊS<Xu<¢
+<
+Èî<Q-<Blƒ<E‹<ëN<∞/<ø´<ª∏<0ë<«!<
+u»<A£<
+YÓ<óJ<SF<é„<a”<˙7<?á®<;JV<
+Ñ <·¢<⁄¨<eΩ<I<4I<D<
+÷B<û¸<5z<	Ê≥<ﬁ•<	'^<Ô¢<	N<∆˛<
+M!<’X<s<
+%é<ñ#<	◊g<	Nd<
+ÿç<7”<©<áÍ<	b2<	õ<<5{<DB<
+m∂<!<ES<ºz<–∫<v§<
+1∞<Í˘<õ <;‚<ﬁ <ÆO<	±<
+p:<†2<Èm<ˇò<Ó<çØ<	›<	q<v=<	(Ö<[û<Ú¡<
+<≥Â<Kª<Öx<Eo<§<≥Ö<,'<â<ÅØ<õÁ<bÄ<6Æ<¨<'∞<¿d<dâ<Ñ><H√<
+D¨<Œa<EÍx<H∑Ã<ƒ<‹*<<?“<∏‹<Ò√<
+ƒ∆<®ã<
+8~<F6<
+<i2<ö˘<à†<C!Ö<=ˇƒ<
+Qò<JŸ<ç<ù<Æd<ÕV<Ù\<
+ﬁÔ<∫<¢!<
+`<
+<ù<Yé<	ÓH<o<
+}I<<…`<´∆<≥Å<B˝<“°<_’<ÄA<‰æ<úY<›…<∞<‡›<Òõ<ú≥<( <t<ì%<zf<bü<!É<<[o<¯<Ô∂<	p˝<I7<∂<^Ω<ó<m∞<NÙ<Æ∆<
+µQ<û&<ˆh<S<A^<òË<õe<L¨<·Å<`é<˘ö<
+ù˝<	2ø<ò∆<_Ú<øá<ÂÈ</]<qE<
+ûl<
+∏‚<?D<Öñ<ëK<˙4<	≥Ù<
+D¯<≠<BŒL<DÓ∆<Ai<<=◊ﬁ<uf<Xl<Ö„<K≤<Ï<[f<>w<≥2<ﬂ{<•Ò<D‘1<D	6<F*4<=Gí<;Eñ<EÍ<⁄Ø<+Î<Äs<9K<∏<	Xá<
+Â<P|<
+'<ı&<!À<Å<
+◊{<n©<¶Œ<éä<¨!<òS<Î<µÃ<Û±<i◊<êÊ<Oì<KA<ö√<∆<πÁ<4r<µ<>≈<èı<~d<ë◊<é<œ™<˘e<K<∞È<v°<‰<oå<8¥<≥<Qn<@Â<	4<
+Ï
+<Iô<∞<<]<Ü<X<¢<≤ç<—<_+< <
+à˙<⁄=<Gî<Y™<™k<ùm<\<,x<
+V<
+}B<ﬂ*<4ñ<[∏<ﬁ°<	‡ä<
+Å¿<(<Bêc<D£J<D©Æ<A^<}<ZR<©2<Î|<ö–<…ë<yx<œ1<<a<VJ<H@"<G\∂<FƒH<>Q0<? <<I¬<()<"v<éË<`ç<©¥<	ö‹<òò<nã<¸<;,<—Z<SR<G <éê<±><≤<◊<µ}<ËÒ<Ó⁄<4!<mu<
+¥O<¨<^<‰ƒ<l®<‰Û<ı<oî<H(<9’<q<U?<@\<Û<D</<	◊í<	âè<â@<ÿı<3ö<ˇL<µi<0Í<·@<ß<	∫¨<	∏À<^+<2<<
+°f<
+G<
+Ω6<O<<	ı<%
+<–î<°<
+ë<	OÚ<à<ød<a)<™@<bÂ<Bœ<ôÛ<
+æ<
+PÓ<ª<ûå<H6:<Mœ	<º:<√<aM<|4<_<◊É<Ï<Â@<ú<@1<=‰¸<E∂ <I4ÿ<Lä´<L+Ú<G¡<H_µ<Nﬂﬂ<J¥1<>,c<¢&<Â<%~<œn<@i<‰∂<®ˆ<Õt<∏><@h<
+’<≤<^@<9Å<Q5<è;<t§<◊q<>ÌÍ<="<àﬁ<®Ó<[•<Äh<9x<^¸<yß<˘]<Q‚<±–<W]< <Ç”<§{<Òa<´k<dÌ<
+≥<U<cÄ<	≈ï<
+£H<ùæ<ÉÜ<M±<|‘<
+4P<
+¨<`∂<>|<
+æ©<
+_t<	ùx<
+K¨<)È<œ‘<HÚ<àà<˙â<1<
+nç<	9<Ø˚<f]<T<_[<Y<_‹<Ä<	”ø<
+î^<Ïõ<^h<H§<N≤<¥n<∑<ô√<•ı<„<Ö¡<±<Ç„<≤d<o¸<@˜ø<Hıô<IGß<LÔE<Lã≈<HS<Hnﬁ<N©<MŸå<AöÌ<ù2<Âe<c<$Ì<Z*<◊j<π1<-j<Íh<˛<	Fº<	]O<E<∆8<nr<ƒ›<
+U|<ø1<BÌµ<K∞q<ﬂ£<Yø<7™<
+Å<	æx<Ó<Hﬂ<‚<ô˙<F∞<•#<‰Ω<Ø"<:j<Ñ<ÍË<üâ<≤¶<ƒ≠<b<<1_<Å<TÓ<∆R<˛t<wÃ<≤Y<Óﬁ<Ç<fÀ<.<|˚<ªe<’ﬂ<
+sY<
+¨¢<„”<A;<
+r<π<
+ª<<äQ<h@<O<!2<´<*<DM<
+ z<
+Ù<
+Ã¡<	«s<8á<“Ç<ûË<u<¨“<óp<-⁄<ë+<Ô©<‹ú<
+Ûâ<I™<<8Ù<â◊<F`Ó;[\ﬁ;òxú<C2™<C“Û<GE˘<ùÂ<¯<ä‘<è^<
+<Ó<ﬁé<’#<≠{<€°<[ø<ÿ<
+µÃ<ÿ¯</¶<	ç}<éæ<ks<ö<J"<>e/<C<Q·<M¨'<A«†<ªf<≠/< '<y<¥Ä<$R<¯ø<ÖA<:<Uõ<G∞<Í˚<»H<rh<¢W<r∑< ﬁ<
+õÜ<»û<ÖK<ÇP<	ƒ<⁄<Pe<Ä~<Ã*<p∑<T˛<?<S5<õ]<•<
+`<
+n <«ñ<:"<
+^<ÖÏ<
+ß—<∑¿<œR<ê[<ßH<o“<
+«	<
+ﬂ’<	]<
+E<K”<
+k<"~<òV<N∂<‹Á<|m<[Z<
+Ës<äÿ<–'<§<
+¨G<≥<m–<ﬁï<xx<F'#    ;\Jß<B”.<C~à<G’<áZ<˘_<º”<T<	´T<˚<^<Tﬁ<gU<
+OÄ<
+"J<Ò÷<<YÖ<	1ï<'D<Ùü<ì/<E<B#_<Bˇ}<Ly6<Kˇµ<Dxû<G¢<_\<]<wñ<£Y<˛}<Í<…â<¿J<YP<h<±<nÇ<·à<t‚<o<›€<ß<„Ê<)=<	C<
+è <ÔÊ<ˆ<z¶<Ä <o9<´À<c<æë<
+ƒ<äç<≤&<,<ÿï<<;ÿ<
+Nd<	ˆœ<Ã<Â∏<í<≠ï<g<˚t<-<
+Çû<ÅÎ<Z∑<1˘<ÕO<≥Æ<h¶<ﬂq<V<·</^<ã^<˘Ω<Üº<õ<Wk<o<êL<ErV<Iñ<<:é,:kŒü;î-û<>1<¨<¿!<$™<“9<πÿ<f<
+—<àﬁ<€S<bQ<cı<sV<£ü<ƒA<Cπ7<B{∂<Zˇ<JöY<>2†<Aàò<BEó<C<K;S<J¸ê<HJ<E∞ï<Kè6<Rn<VÑ<™°<Ô¶<Ãg<úÜ<â<ﬁi<£Ì<?¶< <•´<b<◊Ø<<Àb<0<-¸<∞W<	Î±<ˇ<<ei<s<Ú‚<ml<πÂ<Èt<A°<˝< T<<© <ÿZ< û<ç{<
+ïH<	œ5<ˆd<˚<&<yJ<ì<øÇ<∑C<
+ëV<y<âd<ªK<iØ<H<å<À‘<6Ê<8—<®f<≤ñ<ñ<´∞<I<¸Ü<Ï<˛k<Hé.<IŸl<AùÀ    ;ZàE<=ôÅ<Æ<ﬁÚ<J<<§<{+<î‚<√á<áW<⁄∆<§Â<r√<eÉ<˘Ø<Y<Gi∞<F7†<—º<O*<HE<H·’<OÀ®<P)Ö<OÄQ<OÊ<Oq<4å<Xß<ôñ<ÍB<ÛC<•÷<
+Ë<ΩŸ<ﬂ±<Pÿ<m›<Æb<ÂN<C<#z<êW<:ä<◊\</Ë<Ÿw<
+ˆÃ<ª’<%<Kµ<Ω<˙÷<Eè<Pƒ<
+Ó”<lw<#o<
+#<7<$E<µu<qË<*_<äX<ºé<åé<≥¶<Vw< w<%<$<>÷<FD<øÚ<œk<ªr<&<îz<‹√<*<ƒê<ã´<R{<ª <
+&â<U,<∏<b‹<O?˛<>+ô<AW<=Èæ<>H{<B~%<CeS<MCÿ<L¨Ü<_üM<Ao<C€”<Bˇ<Œ’<dÊ<4w<M*<Ω<
+c<ÎÍ<Lo.<F*Ñ<Ia	<KA∏<G”K<B*
+<æ<KΩF<T@<SÃk<P|2<P—¯<PKj<8†<)
+<ìõ<¯7<‰®<Ÿ<‰u<à¯<7<l˝<·‡<]~<∏F<◊Ã<‘…<ç<9Â<◊*<4≥<Ùy<)®<◊g<∑æ<
+Ò<
+Î¯<˚•<è1<Ä≠<
+§˝<˝·<»º<	œ<≥,<€¢<◊E<•V<ä•<€<H*<È3<ßâ<f<ôh<ôä<o<{<wº<∏”<së<PD<⁄‡<Óâ<ˇ=<j,<<-≥<Õ<ß÷<	ÏY<N}<¿®<Àq<SVv<Aä<@≈µ<<ˆ	<><I⁄…<J9><JdÛ<z<—t<Í˜<EC_<Cˇ
+<˝Ω<ë	< D<!®<{Ï<
+$ã<ç˛<P5ﬁ<IX|<IáÆ<K£ˆ<K‚<A"b<N<K«#<R•]<S4<UWæ<$jp<%Õh<∏Û<3Í<"'Ç<%'<%o“<"¢˚<ˆ¶<#Sæ<"^Ç<ìı<W|<œh<ô<BÀ<L¶o<çS<Zı<#¥<›E<f <‹⁄<§!<	ˆ≥<
+;N<+<	˝|<™ò<@F<ô<T˝<¶É<ïc<4ç<xá<v•<ê¯<ﬁ•<©{<ﬁS<gn<œ√<µ<YΩ<CT<	¢<¡ <Ò<É<®§<Fú<˜±<˜í<¡<øÇ<	òØ<Ö<¸Ï<ƒ’<>˝<œ<	·W<ø
+<’π<b”<?y›<@s<A*ı<I@”<Hø@<>ÙX<
+¬$<	¬˘<ôÀ<›ÿ<Dò<
+„ú<àx<h<}Å<.^<Fu˛<<Â<Akg<Gã<G¥<IâÎ<I˛É<NÁÃ<LØ5<Qí¢< :ÿ<R…<VÙ< ÓÊ<"Ì<#î˛<&<*’è<-õa<*<'Ú<%n…<)»<&Ø< GË<s·<Yd<lc<∫*<R#+<ìÿ<ÓÀ<‹.<Å¥<˙—<ö€<'Ñ<	—ƒ<
+ 9<>Å<	ô<è…<n)<s<În<1g<‡<BΩ<}•<ZÉ<U<ë<k<êØ<r<∆&<ü<Çı<tà<
+‘<•.<–<ÿ<RT<!`<é<ìæ<7<&¢<	À.<;¡<Á§<Ó8<X˘<Ë<	ìº<-<‚<Ax<?`-<@∑G<AhÅ<Ei\<íô<Xõ<
+w;<Èä<•˘<Pe<!a<	À`<è¢<Ì±<ù<1;<kª<?˝<@;<GgM<Gè’<I`)<IËF<LQﬂ<<Á<∏ï<X+„<b8ì<&)Z<,ˇ\<.ı<,∏X<1pΩ<6iˇ<3˙<4Ä√<4D´</cù<)À÷<&∫<%õ≤<*≥<]Ìg<^PW<Yc <UìÓ<JÛÆ<€”<Mö<¸Ú<
+åÔ<
+MH<
+Â<	G<ˆ<ÚÎ<~ø<ˆ}<
+‹˘<ØL<
+zÕ<	ÄU<Õ◊<·<!‚<
+»<]5<Ñ<@»<)<ò˙<î<Kä<
+¸¯<<µK<iŸ<e<Ëå<>ı<°<
+Ä¯<¯:<Ñ	<[÷<ΩÈ<“M<	¬d<Â <
+ñ]<
+ç,<
+Tß<‰„<7‰<6w<K<H˛<<ä˙<
+rB<	Ωˆ<
+Ò<„<)⁄<wÙ<¡<
+	@<Á<q<}g<	A<¥<‡Î<J6<N b<N√<OIé<Ovˆ<Mãë<˘˝<Ø<π‹<#'‹<)Íe<,eI<4UÜ<6»Í<3“<5)4<:U≥<6Ú:<8Ù≤<;“j<5ù </Y<+ˆπ<)/?<0î<pˇé<oÄ<\“Ï<\Ó<N~ó<Ëa<K⁄<ÿj<¯é<‚Æ<	sq<ñÑ<æù<ûB<Ô≤<õ·<
+f'<Jñ<
+H¯<	*“<óÁ<≤<	·<
+äƒ<B<YY<ì6<õ<∂<¨˚<}<
+¢G<
+<¶Â<ÑÏ<l∞<é<m<rÏ<
+/M<<˛¬<«e<;<º”<	Z<<¥<
+|1<
+†U<
+3 <©1<Y<§<`3<Hó|<;›<
++‹<	çœ<	·ï<ÌI<: <œN<õ<
+lT<a•<âD<¶<	q≤<“<<Õû<Æ7<Nô”<KÓg<ä<a<å∆<iá<#V&<+sW<,‚<5cA<9t&<<£#<?V˘<C@<C<>úã<<®h<<æˇ<;~Ù<8Î®<>Tn<t9<tXƒ<tfI<rÙß<_’Ë<^ÒY<Syâ<NœS<A‹S<yW<d»<ìK<¿√<´˚<
+õµ<¡<éÖ<ıÏ<ò<	‰£<	Ûˆ<-{<Ò<sÚ<
+ÓÍ<â˜<R<‹E<7*<π¿<Èı<A+<Àê<ÏÅ<  <í/<!H<<û<é∏<ıŒ<Œp<K4<†“<õ<Ûî<!Ÿ<B{<
+<ﬂ<¨s<
+sI<7Ë<	E<ÃA<ê¨<!N<z<¨<î<dD<#¿<
+√G<
+çd<
+œ‰<°%<¢ì<vœ<y˚<[Ï<|<Ä<˝c<Ê<ZÇ<¡Ó<Uo</Ò<_<+|<!ÍA<2ÉÆ<=ß‹<<ï<><»<A¨<E‘<I0<L”<K‡∏<Id><EÕ3<><=Ä'<?L<Ev<Ä
+<b›<wãˇ<u¸<c—<aÉ<Tø!<S9ù<G-∆<3∏<Ü€<ûí<3Ö<&˚<ﬁ%<E< <!.<æˇ<	’¯<	⁄<H≈<Iá<xG<
+–õ<óü<><È•<˙=<øÕ<MJ<~t<œ<Û<˛Ô<ãü<5<¡K<9U<au<‡ø<Æ<4<€<„2<q˛<¿%<
+ïÄ</<◊K<
+oŒ<~<œÖ<≥7<õK<é;<	ê<Æe<b‚<≤˘<B_<
+èÕ<
+œ<
+˚º<qæ<åâ<v&<|_<û<Ï]<kZ<â¬<'ó<nb< “<Ï\<}6<Àt<&ÅF<1¬<h≈ı<ƒ˝<ld<K¢2<O'<TÕ><Yˆ§<`=•<]€<Y¡T<Sõc<G‡<C⁄C<A|<>v∆<>:∫<Cì<xû<v£‚<gXæ<eiö<Qó<∞ú<®û<_¥<p`<Z<Ê≤< ª<M7<±ı<$˘<ë;<eÙ<öŒ< P<f
+<¯<‚;<
+Ç<
+Ä.<Á<x<ëe<˛;<MÆ<
+Mø<	ˆ<	òV< ,<=≈3<rD<Æç<É<Û.<tw<õå<yù<
+=<+ı<Ñc<¨Ç<˚È<T<ô·<
+Wè<âk<.ô<Ω1<}<	hó<€†<ìK<<˚±<
+Ω<⁄<◊D<W<
+æy<	 ≥<Õ<ÍË<8ë<By<n˜<nR<x<~<
+<KÏ<¡Z<$˚<.·&<<¨‰<{¡<ÅœG<sZ∏<WUŒ<[I<iú˝<oé<vx<qõX<gÇÖ<_ß_<Oc9<J".<A©∫<>>Á<:u¨<@3c<x›∑<w%W<k™<i*<R$◊<iJ<≈<cü<b<SH<Qﬂ<˛ã<{⁄<™<C6<ÉÅ<ë<€s<üF<‚˙<¬î<ﬂŒ<
+{ø<
+pΩ<¨ô<u<™y<)P< ˇ<	ß><	êˆ<	R2<:Ê<A<¥/<Ø\<.<“<‰<·Ú<Ô<	⁄<1è<^<FZ<*€<¶Õ<ï#<
+U∞<Û8<pM<Ç<S<	=◊<B
+<*ï<ú<%<
+_<RÁ<¸u<—}<
+B<	<
+Ë‚<	›<_!<Yâ<P≠<€<Yù<G–<›<	<˝È<#WÃ<)≠ˇ<6
+7<rì><xC[<`‹Õ<Uó£<_”“<r)m<xö<Ä(<5Á<t?ç<jKª<VÂÑ<Q˚`<IFx<Giæ<BÓR<=J<6MM<: ·<bëc<#/°<ˇt<k‡<OØ<˙9<≈ <ö¸<pï<Ú∫<ë<j'<YÒ<i<dj<\<≠(<y< ^<l]<@`<
+]f<AD<"»<Õ<…‹<ˆÆ<	⁄<o<?p˜<E+U<Hy¥<Im<EÇ”<<º2<`¨<®<˘r<	1-<
+$ﬂ<	…N<ÄE<•<H<<⁄ÿ<
+jæ<Ñj<Å<·ˆ<Å”<
+H<
+]*<$∆<Pµ<›<ÁÄ<>”<6v<
+<Ø<Ik<n*<><«ò<{k<<Œ<˙À<’¸<„÷<πb<ŒA<ß∫<3<"\Ø<%ì</À∏<HÏ8<Mä—<LZ<[Iƒ<hJ<|∂(<Åé^<ÖH)<É®ü<z∫ë<p@Ω<\ó<W˜<OÌ<Lπ!<E<·<>Db</¨é<3EΩ<\ß<¨U<4É<ˆ™<U.<+<∑<ÔÑ<<M< ï<Ì<‘Õ<
+«T<
+˙’<sÀ<eÂ<!h<T«<V<™Ó<_|<
+Sk<F<¸◊<Œµ<Ñg<8R<	ﬁ<ì∑<C <HÆQ<Iô<Mï<HÁÕ<Íã<›«<MÂ<ç)<~˛<	$<	ø;<	mA<pÛ<¬<{ß<Ãp<
+l^<{€<©á<oê<Ï-<
+\ì<	˙Æ<‘<6<Ó;<1¯<rf<l<
+TÉ<u<ï<<Æ<‚.<È<Í<„ê<¡Â<|Ê<6Å<pñ<˝<]<!¬¥<'ª–<2C1<>Fé<A§<E¯Ä<WØ<blÛ<u≤=<|œ‡<Å˘Ê<~˘w<r¥<l¨ <[◊∆<Zö<Sﬂs<K9<<)”<5∏¿<'‚à<"Ö«<˜ã<Âu<d
+<Äc<®{<É<US<aŒ<k*<Ö<w—< s<{<È$<∫e<fx<y°<_ç<	≠W<	dç<Ú	<
+K<~<,g<†5<<tß<?Ã<CQ˜<Fıd<JX<I÷∏<CÌl<C˛Ë<D«•<@…E<
+«ª<øÛ<	¡<Ï<
+t!<	Ñ¢<¶Õ<˝<ıl<‚9<“Ø<˝ <
+„<<o¿<<'%<∆(<nw<b^<≥9<[Ì<L<‡<"í<FÁ<-Ω<2Z<∫Y<˝˙<∂g<k<	+<cß<9Ø<‡Ã<?ã<><∏S<"‹<0tÕ<7≥<=ç7<C[b<LﬁÓ<Vπ`<h∂<o}ä<x<◊<tõÃ<ná…<iQé<XöG<V¬ë<Qit<H∆â<6˜m<0«¥<#ùY<˛ê<Nü<6
+<Å<¢<4<j¶< b<ç<LÔ<wæ<I{<∏<B<A5<¿ë<GW<ƒò<úÚ<	W•<ˇZ<≥j<	˘<sS<®<RÙ<
+óá<y<CXπ<F˙◊<GB‚<Jx·<IÊû<C4[<Cún<H;<D|<
+ub<J«<«œ<"S<
+Ç
+<	Üp<“<ay<◊'<„Á<Ô<Û3<
+óû<"<&Ü<]´<Æ?<*|<)›<^<4<cﬂ<ro<âw<	0v<8ﬂ<Än<·•<È°<iø<G<<cö<{◊<vS<c<KΩ<Û<«]< }<-Åy<2—t<8Îı<<G<C]‚<JÔÌ<Y‚ˆ<^(‚<du<_ô…<Y\ﬂ<U”#<Iî∆<E¸É<?m<:Î·</L\<)‚ê<D∑<zT<?‰<)<<è<TU< Y<~≥<˜<‹,<	ë˚<	Éù<*‘<—Å<ú›<Ø<	⁄
+<?<Ê°<‰7<	f”<	D`<‡<«ã<ç˛<4‰<†¿<
+º%<
+v<ÉG<ñ"<Kã'<E»<E Ì<CÌá<@33<oñ<4l<Æã<Ù”< E<
+yÿ<[Í<HÅ<:ÊB<°<·<E8<
+Ìô<	˙Ò<˛¢<
+l<3<ªõ<	π<¿N<∫ª<∞b<hz<å´<ßõ<N6<‡¬<˙˙<WÒ<h„<ÒÛ<	ä<®<ﬂ^<r†<ÎÅ<¥X<Ò#<å<Ë<Î<"èU<&ÊI<-z</ÈQ<8˝”<>ÂE<E≈4<H˜£<KT$<HœU<C˛<BS(<>”j<<$<3Ÿ<0.1<'ÖÉ<#E±<S.<åç<6<q<)€<∂ë<π<º<ïß<€à<	âJ<ˇ,<Î<„<Nh<“<	n!<<sÉ<Âê<	mC<	?º<UZ<8<ÒJ<öº<ÀŒ<
+¡ <
+1á<;—<ım<KﬁÔ<D¨◊<Dû∂<C˚–<?Ô<Ù´<	)<´
+<b2<R<<
+XË<Úx<Lé˙<=ﬂ¥<ÿ<Ü€<`S<
+Æì<	ø°<ﬁ‰<
+ﬁ<Òq<÷t<	Õû<À÷<Ÿx<u<f<Já<_«<ã´<Vˆ<Îã<\=<ƒ‰<q<W<Äó<∂A<ó{<±L<X∆<ï3<ìT<äê<{Á< ∏ÿ<#≈m<)◊5<-9<6´P<8kp<;«ª<;Çù<:ø˛<7-Ù<1Ø</°C<- <,L±<'ê<&z <"K<†ô<ˇﬂ<¶<äö<UÙ<ë	<.<®©<’Â<*<ÕF<Œ0<„ﬁ<	A<R<íC<Ö<„J<âi<∫ç<	˘ø<U< .<O˝<≠)<¥°<d}<Õ<ö<Q"<4X<o∞<mÏ<`<Gwm<0$<≥?<r<	ñ<∑=<X<åˇ<t_<ƒC<èÿ< {<	åÂ<º<∂¥<Ù<Å¥<4D<
+Õ <
+T<‰´<Ñ<a?<MR<f–<Ÿ™<MV<<@§<y´<√√<$ª<	$1<%b<Ô<ãÿ<<¥<¯<¿*<ü%<á‰<wÅ<›÷<Ò≠< ˜Z<"Ï”<#µ<'Y</% </Wö<.e“<-£_<+`°<)1¿<'yo<&Ñ[<$ª<$Åi<!Âu<!mæ<‹k<+m<âO<E˚<£ä<ÀÚ<_<Ò<≈<+<µÚ<T<§‰<<B˘<À†<8≤<a<c°<ô˝<Î<	∑π<…ó<lp<?.<…<ª%<ä…<ÅM<©Ë<ÑG<œO<|<Ê%<<GØK<	4<Ôw<‡‹<Ûò<X}<í<•&<∞˚<[˚<
+›<	¬q<	î<»T<©ò<G<§.<aÏ<
+‹7<
+3¸<Â√<π
+<¶8<ám<)<çæ<Ã<¨e<7Ã<£ï<‰G<~¨<	+˘<v@<P&<{<‡D<±’<éÖ<ˆú<á&<n—<–§<`ù<\<<î <ÂP<!Ã<&û:<%<"•Ó<%"<%¸ <#∞•<!£%< †2<ø<#L<˝<≈<uJ<@<ø6<Qˇ<hß<2)<¿S<õ˘<ﬁ…<“˙<u«<Íƒ<<≠<˝Ç<¥<B”<0Ô<8ä<w<er<∂@<Ó®<Kù<‘<eo<k7<gx<≈1<˚é<
+∂Ÿ<Ô8<™<'À<we<?+<⁄¶<.T<aê<X<ª(<ÍM<	B“<EË<©*<ê@<mí<	3+<È<_3<
+˝â<<	Ÿh<
+L√<	∏I<	ﬁ
+<m<„^<Øm<X´</ù<H<k<∆–<ìs<÷»<˚<xn<‡Ã</6<äZ<ø<Êò<ÑZ<Ë<ª®<k}< H<Ì<ıg<©<íW<"1<F<fì<Í<Ñî<˘<◊R<p+<º<!≤<ë<®s<≠˚<j-<≠;<W-¯<Z£d<Và´<@*–<@O“<H—<+®<«Ç<Ú<‡¯<ΩÏ<l6<	ƒˇ<Xí<)< ‘<64<ÿe<¯•<§™<Ø<'ì<ﬁ<Ä<;Ç<[∂<∑◊<‡f<
+¢%<Œº<∫˘<"ü<™l<Ê.<
+ô†<Ñt<w<å˘<=Î<i <ª˜<R<ˆ^<ªe<åE<	(<*[<À2<
+‹O<ÇÛ<	µ«<
+7K<	°´<	◊i<N˙<D<`i<∑v<‡<•†<Mé<÷i<#∑<x\<¯+<h4<Óì<ËH<\ñ<
+<≤<W<Æ…<k^<jf<∂<ÓX<Úè<™0<Å+<%$<õ<ıB<^_<u%<∑<F<Êà<|ÿ<sè<L«<√m<H<Çx<∂Æ<U°5<Y	Ö<S^À<Cã∑<AL(< O<æ<a7<Ó9<≥ë<Çö<–<ˇ<Á6<»<4ù<~<9<Ú›<
+òï<
+=ß<˛l<nì<ó…<¨∑<1K<{d<±<Ç5<	‰<‡g<6©<co<@Ø<ü¯<Ã∏<…<œ€<ûì<Æ¯<rÇ<ˆ«<
+!<		m<
+æ¸<÷<¬
+<‡π<1<l«<î–<
+g»<(<	_‚<
+£<1Æ<	,<€E<	.Ò<
+–<'¡<ı><~œ<ºa<
+ƒ<	üf<
+ªÒ<o<¥<îÄ<í≤<7‚<P”<⁄H<Û< H<H‡<r˝<)Ñ<˜j<V±<å	<Øä<“/<}x<óe<ˇÆ<cÆ<–Ó<tì<O‹<˜ÿ<ÚÜ<OMC<OıB<U÷<X•4<Sä<<Cál<D⁄â<G3Ä<C}A<UÎ<%(<™<°)<èG<◊<ô"<Ì-<FB<ûs</%<
+©<
+É‹<
+F<'{<ƒ<¶<:<O<Q<ü’<B<ª.<ë<˙ <Ü|<|ß<≥®<Ãr<≈ˇ<Ë∫<¶	<¥]<JÎ	<A)ª<	Å´<Å«<
+õ+<1Ò<·H<∫û<ﬂË<∏ﬂ<Õ≥<
+u&<<6<	`Â<
+mo<
+·ˆ<	#«<Ê1<¯P<
+µC<$y<Úz<∞˜<1<
+Âü<	¡z<
+Áƒ<|$<û<1ä<`<.I<J”<;;<≠5<ˆ5<fG<<r <já<‘^<!µ<É!<3»<–<ï<XÈ<˘6<O‹<!ı<t:<p<î”<ª⁄<í<G2Œ<KÖ <IZ£<A÷0<?D¢<Íæ<Ñ9<¸˛<î¸<Ü<Qå<˝u<4<	Ôù<‹Â<‡∞<»ñ<Ci<2º<¨ñ<2<<¢˛<ôÕ<3H<|<<Áe<
+Õ¯<Nˇ<Ò˙<‚å<b≈<LM<”Ä<mÕ<ê<M<À<™∑<√'<D]H<Jn†<FMµ<;§è<uo<:©<	'K<
+úì<	µa<Ä˘<w}<¯<˛„<xG<	•Ÿ<3Ã<	Ës<
+ÏQ<
+<
+©˘< X<ë<@D†<F⁄<Â¯<<Rq<n≈<Ñ<ï‡< w<Ó≥<ˇ˜<.Œ<u’<=q<f”<<⁄Ó<<œ˘<0<‰‰<∏ß<∆ <ÄV<?ì<u1<¡ì<áÃ<
+T\<I<µS<≈⁄<#Ï<EıÑ<J}<H∏<A±»<>≠√<Æò<Æ»<X<Ús<5~<∆F<%<";<	Ø∆<h<¢≈<x<ÌÌ<‘i<–»<› <Ì4<≠î<{⁄<t+<˝g<°´<
+Æd<±e<˙¸<¨<à <[ä<⁄"<£7<¸•<‰ä<"¯<É2<ƒL<Cá±<Jﬁb<J;“<?õ<ôæ<;U<‹<
+Ñ•<	ÿ∫<u‹<Ñ;<8œ<5p<ªŒ<	ó]<	w<	ˆ⁄<<
+Z<
+®L<\}<∫ö<Ω<Dë<7<∞<
+˙:<ì<¬!<3£<x	<W<
+⁄è<‘á<
+«<K‡<.∆<ÀJ<œ<Q7<"<P¨<qõ<”l<≤£<e˛<)<òÔ<.8<üç<	v%<
+ıä<°<<¬<Æâ<°<IVñ<§á<µs<mr<( <w±<l<7<#Â<uÔ<c <i.<‘»<·<%©<ı<R(<HÉ∂<@à<{ê<å\<B–<˘<
+ <"f<	~f<'<7<;˜< I<3%<æ <≈<º©<UO<Cã<9˝<: <F\8<Mlô<kÈ<%b<-B<
+op<	πG<°Y<	Ö<p<t¿<l<‰<EX<+Ç<—<
+x<∂Í<\Ö<âﬁ<í<Hâ<Aa<É≈<	Uj<ÍÚ<fß<∑H<Ω’<í"<f<ë%<
+ÁÛ<≤4<	B<@<_'<∏,<6I<…(<3<Ç<%˜<ú<óÿ<Gá<	ı«<ßß<_e<ÈA< –<ËÒ<S=<W´<<„ò<Wi<I¥0<Æ¨<ˇp<
+í∂<¶4<Î@<â@<N¢<w<ªÍ<±‚<g8<{<Èc<ò=<zá<èo<LÒ<BZ7<¨<Î<≥l<¥8<	—\<€†<	_¥<M<C<ßπ<ı’<À<‹<+Õ<ﬂ<q™<27<[±<Wñ<Fì®<Mû¨<åÌ<
+≈N<><
+b<	…S<¨¿<	^<<`Û<BR<‹¬<k<LÕ<Á˘<
+»<—2<âº<£G<Y{<6<~<˛≤<Ö∞<wv<ªõ<¸<∑o<Á<?Ô<¯Ï<é7<¥ﬁ<ìì<Â
+<	Œ—<›ﬂ<◊«<Tù< <<
+õõ<ñ⁄<µp<ab<	ø"<	≠¢<
+-S<
+€|<
+õ4<•<	
+Œ<-<pë<˚Ù<	„<∫<Ï~<	[‹<
+∂M<“ø<3∆<K<⁄<ÑÓ<˝4<Iî<ˇ{<òÜ<Î1<sÉ<ã<Eô¨<F√T<K˛E<R®<Qm¢<T<ø<'<	»∂<
+ó˜<^<ßÆ<
+7?<PÛ<‡ì<	J-<∫X<S<›u<?5<‚ˆ< ><Ç <<Eó<	Të<µJ<Cç<ëd<	ôw<√K<	Oì<e¨<
+Dd<
+|<´¢<Ù <⁄Û<˙¿<;H¯<\÷<eÓ<K™<§ÿ<0˝<M<ﬁ˝<C-<Ñ:<w]<àì<|<©}<o{<ªﬂ<™Í<
+Ü<QÂ<M)<
+≠¡<	∑¨<bc<	7ñ<	ä"<	t'<èT<¡˝<-<DC<íØ<√©<&$<MN<<+D<_<_Ç<E≠<1A<ß2<
+©^<ùm<üΩ<Ω<:x<$<
+≠ä<¿4</‡<ã£<Ä»<NŸ<I´<®?<ﬁX<G<H˘<Kj<U#B<V¨[<Y6<—<
+ﬂ†<	≈/<
+ÕÆ<˜Ö<€<	·<J;<¢◊<	'<≥<5ò<c∆<ˇ(<‹‘<P<¿«<B⁄<	Vk<ºç<ª<É%<∑j<	ñR<èá<	R„<m©<
+∏<	ÛG<ªÖ<ÍØ<3Z<ﬁ†<>áß<≈^<*<C{<ÊÌ<H6<´é<ïÜ<gì<õË<Kf<|%<Et<‘ó<H∏<Ok<#<
+Z<≈ø<]“<
+Ä:<
+BQ<	†3<
+™{<z{<S<^C<Có<8<&O<òF<£Ù<{î<Yû<•O<ùÍ<≤†<∂<û<˝’<Ó<∞V<]ê<FJ<™Ï<ç£<Lo<Y.<¯<zÎ<Ω¶<ãÿ<”-<˙–<J€-<IË<K:Ô<FØ<IWè<XÕE<VÏ¡<Hı<CäB<=v«<øø<M<¬W<Y<	Ω<
+vM<u∞<zñ<0¡<ø <4ù<ó«<»M<ó'<é$<g–<9N<—‡<ßK<z™<‹<
+©Õ<∏Q<$-<ëe<	$<‹…<GÎ<\<Aá<@¶,<<0ı<:O><H4<&"<0‡<ñ<
+8¬<o∏<
+ë!<	y≈<	{<	˛§<Dz<µö<vu<M<cL<Ä<]<¡k<
+V´<
+-˘<ú&<c<SÙ<ôS<
+j‹<	A<ç€<æI<ˇ<oº<zÉ<be<µ<€“<·~<¢<{ö<EA<Â¥<—„<@…<ö⁄<jo<}ª<§Ï<`U<®™<‰<NÙ<g◊<A<œº<N–ß<N∑o<L¸Y<E=w<Hy\<Yé∆<WbT<Fó7<F`A<@“e< l<§ô<ñH<ˇé<	∫D<
+)m<r2<º≤<≥<z`<0˜<£ç<≤’<
+ˇ4<bI<2õ<Pg<Üh<Ô⁄<=U<Ü¶<
+ΩË<˝G<©≥<ØÔ<ÛÅ<∫<Ü"<
+¥<DDS<Cûè<<x<=¬K<LQ<7Ã<Áv<
+‚j<
+|è<Æd<
+ï{<	hÏ< <	eÏ<N—<ˆˆ<1<ë<PÏ<¶	<Q˝<=•< Ü<m7<-)<Ò<ë®<NÔ<ÿr<
+Yd<’ <F`<h<⁄e<@<ñÿ<Ú<R<j~<
+;<y<á<^…<o∂<È;<ı˛<“è<o§<J3<Gs<ù/<πs<sr<˚2<
+:<Ô<∑â<†Ù<I:<Jr<KªN<U]Û<SŒQ<At»<éç<¬<&<z«<(Œ<‰<êœ<ÔŸ<
+˚´<8q<+c<8º<,)<§<Éú<|‹<jV<
+Eµ<
+oñ<
+r<	—)<Nv<¶<±ˇ<˜<<<&°<∏\<\¯<?_©<?î<AÍπ<A¿Ñ<?ÿY<A&<NÎé<L<Q£R<â”< "<
+¯<Ω.<	kÈ<·U<ÉZ<	]<
+ﬁÚ<K<
+Ê<º¶<
+¢y<î√<æ<èw<
+:Í<
+Óp<
+0≈</t<Y<.<ı<<å&<à<<*Æ<«î<"Ï<>¨<<8j<^ù<ÌT<;æ<≥<~ß<ø<à<.g<
+é<	Ç∞<	µ</<q§<ÿ<Z˚<˘œ<2ì<']<ﬂª<GÄ=<K≠™<L§O<Tgû<S-L<@ˆÍ<¢a<å+<&à<ãG<g<hI<Ã<√o<
+Ú|<¥<¥d<ß<åﬂ<7<ì≥<ö3<jı<
+Aç<
+o <	;<	U˚<Ï∏<q‡<6§<ùí<g<@Õ<≥<n<C-I<C⁄<Aº<Aõs<@#F<A`<Oü<P1<V–<á<?ä<
+<«r<	Ç<<¯e<	æT<
+ﬁ<£%<c=<
+¨<
+≠<Í˛<à$<Ä<6ô<	<óô<Ô+<<bh<KA<HØ<}%<Í<‚‰<
+W<Xè<ªY<œÂ<3¯<§ê<®«<
+
+›<-ª<;≤<Cr<Ù<ˆñ<∆°<M<—<ßv<{r<ﬁ∂<ã<I<lF<C(<£<»}<ú<K n<HÉ<hC<Óª<¥Œ<‡∂<πQ<¶Ó<Ù◊<
+N<¨!<
+Vm<√≠<H<
+ü<ÍB<Õæ<≤•<ÁÀ<	RF<ˆ<í˙<	‘'<	k<˚<
+>±<èÓ<:Ê<√˙<◊<wi<<<û<x9<b4<EL<DÌ3<@úÚ<@∞(<=˛Ô< <+å<
+∂x<
+ä“<¿”<ëe<Ù˜<F®<ö<Ë<@¿<9<Œπ<	5<†ã<	ø@<<P<	]„<=Y<ê<ÈP<óà<Â®<Qä<ã<9:<y‚<ß√<Îe<
+Ãj<	Î<|<Ì3<€8<	Ü<
+*∫<Û|<–A<…S<E⁄<‚¥<2¡<4≤<ÿí<ø¥<øK<r˘<≠<ÅJ<cµ<A,<¨=<	“n<Îe<Kî?<E©t<$§<k<ƒ…<≠$<à‹<m<Ω<
+Hë<f<
+à€<˙”<oê<
+Jº<≥q<æÌ<—Û<≤`<	Ä<ùH<Øç<	–{<	|
+<˛è<
+ë]<∆<ã≈<¿À<.S<ﬁ©<Ñí<<À¸<C„<Eë∏<E.&<@¶Q<@¢è<<ù<÷<
+j8<
+&;<
+dª<’j<ˆ6<M*<}j<J`<≈o<Æ<°n<~B<	\‰<y≥<	hD<gl<˝W<8<È±<öA<Ê<˚©<
+Ò}<
+ÚÃ<˚/<€^<ö<"@<ˆ<
+ÏM<˛V<:ﬂ<X·<ñŒ<><Œ.<Lˆ<|$<_z<c<(W<C<=Ì<ü<pl<#~<!</<=C<Ôï<‘a<Á<^{<ÿÉ<,‘<+<ñ<ŒC<;ê<RD<
+∑<Ê<ˆî<§6<yB<sò<	äú<
+<lƒ<ﬁò<rˆ<≠Õ<Å	<	Øi<è<∫@<
+Àù<·N<
+à<ƒ><ø<ú<
+Æ”<£œ<Úº<‹‚<2Ï<÷m<è©<â[<W><UA<µ‰<ùJ</ì<¨<#¢<MD<	,#<< <Ó<<ﬂ"<i<¨ÿ<^ê<∏z<‡Æ<◊<	4<	Ñ¨<
+mT<
+È><
+L≥<	ºg<(+<O≤<&ù<<ﬁ£<í<
+ªp<	<ç<
+É≠<s@<7¬<I<i <-i<
+†f<A<K^<Ô<	/ı<
+”<û~<Ï«<H<qª<©<«¥<X}<&<B_<§<•<•˙<ù“<˘À<ÿ<
+“G<<3<xä<Çú<
+í<,ÿ<CU<“s<-»<”<	1A<	Ò}<Gå<·Ó<ª><´<}8<	ª´<5⁄<ˆ«<t<“i<
+$$<°H<tz<8I<"á<°<N˘<ˆt<?<<ÿ:<'b<Ï<É<VõÁ<¸Ê<ı<â´<‡ <⁄≥<ÙŒ<◊ò<Sr<#”<7ª<Q<üù<“|<
+1<™C<	Êë<’Ø<	{Û<
+i≤<w¶<.)<r<3?<UA<õ<	Õô<¬≤<È<Ói<
+ﬁí<	‘<	h≈<Æx<<Û<†<∫<‘J<	d<
+•Ú<UH<ÁÙ<¢<gZ<)¨<§∆<0V<QG<†√<ß;<õb<!f<Ã<7{<
+a∑<"s<$™<º⁄<<
+÷ˆ<	∫<ˆÌ<Å•<•<há<ØŸ<
+©¬<ÒJ<Õ’<b<HV<™Å<hÙ<
+ß“<“Û<<<(1<Yã<
+98<7.<p<ÌM<	XP<ˆë<√<o.<oˇ<J∂<^\<íå<
+#°<6<Ôü<Ì<
+∏1<ΩB<‡<ıq<ﬁ<	Ñr<
+J»<<√F<ò<&î<“È<≤#<	è<Ñ≈<wd<ÍF<tÙ<¿œ<
+ﬂÕ<?À<vŸ<ÑÌ<í†<±}<
+>ê<@w<√<˘%<LÎ<ûØ<s˘<x)<º√<˛x<‘o<
+B˙< /<πr<ﬂ<
+P·<-c<8ú<F<~†<Vß<W<¿<˝∫<9<FÚ<rË<cX<I≠<Ì<KB<òö<&˜<üÜ<X0<
+ïÇ<∆∂<û<A <—«<Ω˚<¶*<
+#–<ﬂ’<ÌÃ<r<Ñ¬<ﬂ“<kâ<
+èl<¨Ì<¯<\v<å–<	È<ƒ<
+Ù<ﬂ[<	>n<?õ<q3<rò<ÄA<c∏<cß< ≤<
+b™<•í<U<M]<	¨<<N<Q<˚0<˛´<	ºl<
+ì<êw<É<!<Ÿ…<Û<h<
+(≈<Ûë<î<Ás<ÖÃ<÷a<
+∞¨<
+Ó<<^œ<%<±ï<é<
+!<
+›∏<
+†–<
+˚<É<$b<&§<˘<ﬂá<›6<@]<Ü<
+£t<¢B<.|<y^<Ç–<#ƒ<d-<1M<§E<¬<Ñy<≠<¡H<ßø<)è<Tù<ê<¬|<
+?ë<˝r<Yú<∞‹<ı<^∑<7˚<
+∑§<ë{<˛<FB<h;<Dh<ÊÂ<⁄<ìS<i»<¡Œ<qõ<	‹S<Q¬<£K<∆í<'=<ûV<íÿ<
+T<4¯<ó˚<Vô<	˜±<∆X<oØ<iŒ<
+<<i<	‹°<Ñ"<Ω,<√-<
+xï<>’<Ç‘<|∏<“‰<	é1<	Ÿé<TJ<¡˝<	Ø<	“r<	®Ü<≥<Éâ<Ó≠<	<n÷<,<bM<
+°◊<	¿û<Â\<ç[<È|<$q<A%<û<0<¯ã<^Y<ÕÙ<n<lY<
+îá<Æﬁ<èı<dî<b<	÷¶<Ä$<øè<òﬁ<«<	L#<-˝<l<_≈<·<€6<—<	øı<Ü <$ƒ<]ë<|<	û
+<∑≠<*<v§<Ò<”<‹P<
+_<UP<'t</2<;(<Åã<˚&<4<b¢<S–<´ô<J0<	Œr<Öë<öU<Œ√<Ä <øÏ<8•<	‹ﬂ<é∏<ﬂ‚<<¥<	◊è<Û⁄<É<™<	”Ì<)ä<	Íb<ïu<ô‡<ª»<
+{Y<ô<D<Fé<ƒ˛<	ìü<	√h</|<îB<
+⁄f<	∏<	ﬁT<P◊<må<∞˚< ⁄<Øm<v˛<øM<5<	∆G<Y<ûU<≠/<$$<zä<çÀ<
++<ä©<<	Kk<L<ç§<Jô<ÖÚ<™<('<É¬<
+t2<^P<<¡<7Ÿ<Å<¶Ì<ô<h<|Å<†÷<–Û<≈t<<)<ï”<3≠<uÃ<ÿ`<“r<:›<˜V<
+`<
+ Ù<D⁄<'<2˜<à
+<
+(<`y<fô<á<â<cÿ<_Ñ<ê›<ƒ’<ON<wÆ<[Ç<XÓ<e‡<ß+<
+"Á<KÅ<⁄<
+„ <A<u<Ç†<•é<eZ<ûŸ<
+°<	ˇé<Dë<x°<åÙ<dL<î)<
+F|</Ë<ÚÔ<<œe<ç∆<q<xÅ<§X<ZR<(%<d~<ra<ø¶<îs<W\<‰ﬂ<\<
+¯<ú8<Ëä<	Y<	ú<
+å®<öÎ<Äª<·–<]n<*p<	y<
+Úç<qC<Ô<¶Q<´R<Y<Œ<	_<ô<·<ú><|0<n=<ë˜<%<~Î<?<x„<Œ{<ôº<Ah<	æ<
+/∆<Y<ì6<Ïî<é∂<	ü(<
+h<§å<ø><Ò<”µ<	•¨<@<ÄÑ<µ<
+Ò·<Á<˙\<º…<M®<√±<òX<XA<{:<5æ<Eb<
+≈<ê<◊ç<
+Ì¬<Zî<{˚<ÍÇ<£”<eÜ<˘ó<
+Ãî<	À|<K¯<	]<G<~â<≤"<
+9À<<Úº<Î<9Ó<Ì<<	\<v`<Œg<≤•<õ‡<±f<Ñæ<”<WH<π<;À<∏<lô<4˚<°Ê<
+≥<	Ú@<
+˙º<
+¡Õ<4k<±+<le<¢Z<Æ⁄<›<<M%<≈»<
+{.<∑<√È<Ÿ<„˜<˛i<ZU<•/<ˇ8<'Ê<Ë∏<ÊI<Éô<ÿˇ< ı<
+á¿<
+êπ<Ì·< <’Í<Ç<"^<»ˇ<ıY<¥a<
+l<ß<¨ù<
+µ<˙,<ì≥<qÆ<6<ç§<	"‚<4Ì<¬„<
+S<‡]<íÀ<ø˘<Z§<‚<Ä <	ÂS<	”d<
+«<
+ÚC<
+›0<
+cQ<jR<’˚<›f<úπ<	€<
+j¶<
+2<	›<ôg<ùë<	…</y<F∆<<<Èf<∫<Ω<<·<Ωœ<d™<ôR<ÏÌ<=∂<?’<2»<<<6<Öÿ<*õ<3<<æˆ<Ìﬂ<	Ó<K∏<¥z<Ç<°á<†<%0<V¶<&É<	˘0<ê}<FÒ<	Û(<q><î<ï5<“∫<K#<èò<,ä<g∫<
+˚•<Œ<˘<√›<–·<ıõ<<ùç<
+õ‹<Ω+<2<¨“<OÈ<
+•<Ó%<S§<y≤<R{<Cù<‹P<∞Ω<ø.<?í<	Ù<
+Ú<$<˛ÿ<áÙ<2Ã<
+™<I-<¢¡<˝™<ïå<Ae<Üñ<	µ·<	œ∫<É/<à∏<
+¬√<
+<¥r<<ê<∫<ëÎ<	¨<
+TÂ<
+Cí<	«í<”Â<0<	´<<{F<K≠<È<“;<æ÷<$#<èp<<@<€<@ë><B©c<6F</ü<8&<I<˚<G<ÄG<Km<‘ú<Z<ÊQ<j<‚+<Õ≠<å©<◊`<ç—<”<≥ò<’S<3Ä<H¯<<<Ø7<¶r<We<
+"<\ô<	≤g<d^<†<
+ﬁÒ<Ò < À<Î≥<L<	“<√€<¿¨<É‚<ã<
+x±<ÀW<y<<˛<ÔA<
+H<NÒ<˛W<Ç¯<s_<¬:<)8<>µ<*u<
+Ô.<	äˇ<	a><_<b<&·<æo<éc<	OZ<™&<éU<?«< 3<OÅ<.Ò<
+Ì¢<?
+<ƒ<®î<8<0»<Û<Íó<F≠<È:<˛4<†Î<
+g¨<
+Ò <öp<âc<˛ï<Uû<‰K<àZ<
+î@<
+cy<O<áI<W©<•<	WÏ<	ô÷<
+bÈ<Æ—<Ü6<S[<
+1√<∏	<‡1<ùA<
+%i<∏o<w<4™<∂¶<
+Ä<<9N< <Ó±<Vñ<ë◊<“	<‹¨<	jE<è<Vˇ<Ûc<Òô<
+a3<πé<ú\<ıj<¶<õO<öi<)≈<Â∏<ú|<u-<Ê<[ƒ<b9<c<ª∫<<=w<⁄û<|4<"Ω<S<;:<ßÊ<hm<
+œc<	A†<	SŒ<7∑<©ë<∞˜<≠¿<Xm<	Ë<–â<˝ñ<EØ<ù<ü6<Ü2<L#<åå<≤Ω<ôó<`˝<Öa<XE<<-ô<ıO<Jg<¡<
+4d<
+”˚<fÑ<K<ı∆<^$<)Ë<‹(<
+⁄%<	ÊÏ<˘<àˇ<DZ<XG<Nò<”¬<
+ºá<Ö<P<ºÎ<
+6i<ÓØ<>ñ<2<9<“´<4Â<áU<gÔ<	F<¿¬<µm<
+[.<q˛<π=<
+¸?<∆ù<:<_S<e…<	x∏<
+∞U<)‡<{ñ<{^<ÖX<ËÕ<	àk<	›Ç<"˜<	»<Ø*<z&<∆R<˚<<ì<°<¿$<I <
+≤<c<5<â<§X<2z<L<0y<C6<¨<	i£<π;<	7©<8m<‚X<¬q<Æ<Gÿ<Rñ<D<ÖÌ<óÚ<∫<úı<hÁ<JÂ<	J⁄<àò<ÏÊ<üi<
+C˚<û <<®é<Oà<Ë—<	¥<	RÕ<†≠<ﬁ◊<‹<5<ñâ<‰≤<øÊ<D®<<
+Ôe<	‚/<{«<®<—<…Ñ<<
+ç≈<	:/<
+¨8<¢è<} <Uä<©<<Ú<+H<bf<·<c!<óO<	H÷<uR<	ìæ<›<èè<
+Ú<aa<-(<*O</ñ<Es<gî<A2<†ø<
+E±<	e´<d<9æ<‰f<Ï¶<àÁ<Â<D≠<
+‹|<£z<Î<?z<hR<	◊&<·ñ<»’<ÈJ<ﬁª<q<mÿ<6…<è|<A6<	l∫<≠A<“ƒ<
+KÈ<.2<sΩ<H<≠+<™P<˘W<4¡<aå<à∞<ê,<ià<?ë<	ı<YØ<e<‘<	˚Ñ<…<ˇZ<uŒ<Eé<<	∂'<	2√<èù<ÍI<j<06<Ø!<Ù<	5<z6<
+≈√<
+jÛ<	[ <Kl<ÿ7<ˇ<HD<2V<
+lj<	:<	ˆ1<
+ﬁ<1?<q<®ó<I‚<©<Wî<
+‹<Ì9<ı·<q<†<öü<x¯<
+ŒI<=G<=Z<+ı<<Æ®<Å¨<@r<
+f<	˘â<ym<
+è^<π=<KÑ<f6<<v<ûó<<Ô<
+nû<ïN<≠'<–≈<	◊<jÅ<x<ë<K<r<jﬁ<öÙ<]∞<¬~<◊{<¯’<{≤<+g<Ï¡<Oÿ<}©<]ª< <€ø<	ü—<
+hù<
+Ùÿ<˜®<⁄k<ª”<t<	Úî<
+“%<0õ<Æ<å'<@√<p<á¢<Ï<öS<πﬁ<˚f<Äˆ<
+ò<xá<ó:<∫<q¯<7}<ˇ;<Jñ<%«<Ñ<ùª<£«<a&<á$<ñ¿<¸?<W@<	ó•<	zN<(<à<P¿<Ëî<é<M><y<^Â<˜—<[∞<ãÏ<l<å#<Q`<◊Ω<G< <v5<
+◊¶<jæ<
+|¿<˝<
+ê∑<÷Ç<n<⁄<Âª<v¨< :<Nc<7Û<ãö<	bF<ô⁄<œÒ<Ω‹<∞§<Yƒ< o<Ä<Õ<<.@<3<¶<äb<ª_<*ø<˛Ù<∏Õ<z<Rq<€<¿¸<
+º≠<z÷<	p·<
+ †<
+;ü<°ª<û≥<ø¡<°R<
+?<
+˘Ü<î~<<À€<J˜<&ª<ç{<…Ó<éˇ<ü∫<Œ«<2ˇ<	’ä<n\<Ö∞<q<~õ<,¢<˜^<√ù<ô‹<úÌ<‡«<=<cú<˛ê< 9<Ô†<â`<
+ÚÜ<
+≤U<08<∂<÷t<É
+<˜i<ó5<;BÇ<:ÿÄ<:<X¬<AU<mË<å<rÜ<k<kå<»È<
+»˛<∫B<≈<Rﬁ<ˇd<ó<œ¯<
+£√<
+xI<∞≈<t´<∏<…<£6<∫4<ÓW<˙ˇ<8ˇ<u<	⁄<
+áH<Nn<Ù<E¸<
+Ú<	Wî<5-<F\<h<SQ<'Ú<Ko<
+¯Ë<JY<	©†<	,j<^	<‰–<ô0<B<„<j<
+R≤<Y<ª…<ù<‘v<Cﬂ<f(<YX<H<[J<˜<	+Ó<	Ñ≥<
+ﬁ\<÷”<‘„<	è4<
+
+q<+ï<
+â*<As<°A<†k<Æ&<V†<Üú<	√◊<Zk<≠{<w|<b~<ùˆ<
+?>< <P<i¢<”<Ò<zó<<?Î<g<:ˇ¯<1b<•“<k<∂Q<˘æ<{<<
+⁄<	P9<æ∆<UΩ<Ø[<`…<ôÒ<ŸÂ<¿)<œ-<‹<Ao<Ì<6
+<π <7s<+Ω<|N<›Ë<∫<hc<π<
+ûm<´o<1I<—º<¢Ö<
+ø;<
+’‹<	O<
+ß"<ï<◊Q<Hû<;q<&<
+Ññ<Ãë<	`+<	Yﬁ<§é<˚ú<¬»<åï< <`Q<
+ã˛<lı<–/<m<ı<`"<Xs<V<Å+<∞v< ≠<	n<	Iì<
+¡]<C&<t•<	¶Ì<
+ <e<
+^∆<µ<gÅ<∆z<∫ÿ<Ï¥<G<	gΩ<¥y<Ìˇ<Œ◊<mÿ<ü<
+=1<R<ﬂ7<¸”<SÍ<Ê<•¥<æä<H£<k<4éØ<*∫Ω<=<ì<Ûc<U<Å<	§˚<˝£<Ù1<S¡<M‘<@f<≠f<Ç5<Ì–<ªÅ<‚ª<Df<Ω<
+„/<∫?<r=<ˆ<'–<ñ∏<'<≥<q<
+ì.<@Ç<
+E\<ﬂ6<ts<`Ñ<]f<	UÌ<qq<	ws<⁄G<r}<Nœ<s6<O<¨¥<?ÆÁ<B>\<¢<fø<`Á<m?<El<Q<¥%<e<	ì˙<HÌ<˚‚<	9t<
+·Ô<
+Ú<ÊÊ<9˜<»Ç<.<Á&<ñê<›a<,
+<1U<<ˇ$<Oñ<àz<	·⁄<Õö<-v<b<ò<}K<Î<’<#ñ<$?<
+´<≠9<	'À<	±R<ör<4⁄<†’<ı1<né<ç(<Í9<Fæ<Vn<fä<È3<xQ<êB<¸¶<)S<Ä+<Wø<@T<®•<Ω‹<	˜!<>í<ÖR<∏<	ã‰<mÍ<Ç<kØ<áÜ<äQ<‹<K <∏œ<π<
+><¸5<
+€<éG<~u<
+4Ô<2¢<ok<Ö/<	0 <’⁄<…4<Á®< <(r<+‰<rE<y<C@Â<EˆE<Ôÿ<ñ-<î5<~é<äT<Ÿó<ˇí<
+˝<	9À<÷©<âZ<€º<
+¥À<	…C<5Ò<
+¨v<`<Ω?<YE<ﬂ¢<Í®<y<Cß<;e<ˇK<ãã<√<	√l<è˚<ù<<… <v∏<∫<·t<Ç<dO<
+ÔÔ<œû<°ÿ<¶1<ï<á[<eé<‹†<W˘<S<cÄ<Ù˝<Œ¿<ãN<âÀ<
+π,<
+‹}<
+£<+Y<ﬂı<K”<…¢<KÒ<·Q<
+∑<
+Ò<(ú<	xä<π5<<
+j<≈p<gÁ<o<<	Ö<e#<ç<*U<ÃT<	ö
+<∏F<
+<	âˇ<0À<¿˙<|€<Îˆ<≠'<∏<
+YŒ<	U{<®o<
+§¢<”Ä<@‹"<;ˆt<?a2<A¨<>á3<>G,<P£<:√<Éœ<∂≈<b5<<˛’<hN<vµ<	rÕ<ﬂ3<˛M<ê~<ë=<Aÿ<;u<–∫<Ö%<\<N<	Í˚<	Ÿ¨<Ô<èZ<7<	ôÑ<
+…<CB<	6˚<ÀÕ<7ø<	$Î<O<ïI<
+Mç<\ﬂ< ®<ty<	ùÂ<¶∏<èi<™£<V<	ˆ¨<«<j†<
+˜<
+Fò<kp<
+√”<	
+·<õı<	Zæ<<˚≥<a∞<˝<¯¡<Ö&<†,<bÔ<
+4ã<Ôæ<…ã<…<Å∆<=Æ<`<í<¨<rÄ<ª¢<–<5<˙†<_é<	∑y<
+ãÖ<o¶<#‘<>f<7S<bi<u˛<
+πç<	°<D*<
+ö¡<SÓ<DTf<>·<?≤<AVû<A©Ú<Ay‡<;<
+˘S<Õ/<úÛ<Ö„<!Æ<úF<$k<ûI<	y}<3Î<kê<<°⁄<Fm<:ß<¡Ω<∞*<ø´<=<	”Ÿ<	®Ö<€<êŸ<&m<	ï∆<
+≥Ê<5É<’i<˝‘<@m<	i <≥Ô<Û<	»ƒ<¢<Æ˚<KN<	É‚<t)<y<29<§@<	[˜<@K<*q<É≈<ÃÄ<ï∞<
+•g<Ò	<á_<Ë“<ªc< <≠›<π™<˙≥<]`<≈<Áº<>?<»g<4¬<c$<$Ö<»)<ˇÈ<	[<
+ÃJ<
+s<©^<óí<è<´Ç<˙ü<A®<
+‡ﬁ<ÆÊ<¬Ô<ëX<	s‚<˚£<Å9<”ﬁ<ºâ<ªˇ<R·<;ì<?›;<IMÄ<I†<Q ^<P|]<H≥Ê<E50<=úß<ˆ“<?Ü<üs<hÈ<{é<7<
+P»<
+"É<
+il<¯<d	<Ô <˜È<äò<
+†∞<Ω<âù<–F<Åˇ</<ô˙<m˝<
+êN<
+<
+o<b∂<	#’<ôñ<	8Õ<Ø'<	·<:,<"<jÏ<ç<ìÿ<IT<àõ<	/Ù<≈j</a<ªÊ<îó<n†<?<äq<Ï<uj<
+-,<~<Ù<OŒ<Ùæ<J›<Ñˆ<Â<…•<â<ÂB<bå<ìÄ<\<b§<mò<≠[<›=<3]<
+ÃÑ<›Ñ<≥∏<Dµ<µÕ<	xÕ<
+<π7<
+Ω¡<U<µ%<
+ó˚<~<Ô@<
+ó∑<ˆ<ZÍ<@∫<@–É<>ëB<?É√<J<J¡h<RL0<Qñá<I@*<HÂu<@˘p<>ê©<;·<µë<Ø®<\∑<
+Ï*<
+I¸<
+<	È˙<≈ˇ<w%<ü<Á'<.<
+0ú<D%<@U<‹<®≤<,œ<¥a<CÀ<
+à≠<
+
+ª<
+`†<g∆<	<O<£Ì<	L«<⁄<
+ û<≠˝<{h<≈ø<È<ïà<ê	<Ü<ä‰<$è<ª«<Åo<Êà<}<|<π2<™<∏<√<ºÙ</0< “<Fı<ùò<>&<*<rD<—<;ñ<Ω˚<πÕ<Ún<&T<≥]<Ü§<
+Ëπ<·G<´K<21<
+˜–<∞G<1i<
+.Ê<
+”U<:<Û(<Êû<£ú<Ã<ñ~<Ï<ÎL<ﬂ”<A<‘5<w<HN<E∞›<LÜI<L	¢<FZ∏<F¿<GSÈ<õå<'≈                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

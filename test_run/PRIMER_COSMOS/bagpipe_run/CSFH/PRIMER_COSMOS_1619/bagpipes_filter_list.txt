@@ -1,0 +1,8 @@
+/Users/chennuo/research/PASTEL/bagpipes_filter/F090W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F115W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F150W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F200W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F277W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F356W.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F410M.dat
+/Users/chennuo/research/PASTEL/bagpipes_filter/F444W.dat
